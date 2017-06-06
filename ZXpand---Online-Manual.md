@@ -416,18 +416,18 @@ ___
 
 The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
 
-|Code|Meaning|
-|--|--|
-|1| Disk error - the card file system is unreadable. This is fatal. |
-|2| Internal error - the card file system structures are inconsistent. Reset should fix this. |
-|3| Not ready - the card is not responding or no card is present. |
-|4| File not found - no such file exists. |
-|5| No path - no such directory exists. |
-|6| Invalid name - the specified name contains illegal characters. |
-|7| File is read only - an attempt has been made to open a read-only file for writing. |
-|8| File exists - an attempt was made to open a file for writing but the name is already used. |
-|9| Auto-boot menu not found - menu.p was not found. |
-|D| No file system - card is not formatted or is damaged. |
-|F| Timeout - a times operation took too long to complete. |
+|Code|Meaning|Explanation|
+|:--:|--|--|
+|1| Disk error | The card file system is unreadable. This is fatal. |
+|2| Internal error | The card file system structures are inconsistent. Reset should fix this. |
+|3| Not ready | The card is not responding or no card is present. |
+|4| File not found | No such file exists. |
+|5| No path | No such directory exists. |
+|6| Invalid name | The specified name contains illegal characters. |
+|7| File is read only | An attempt has been made to open a read-only file for writing. |
+|8| File exists | An attempt was made to open a file for writing but the name is already used. |
+|9| Auto-boot error | Menu.p not found on the card root directory. |
+|D| No file system | Card is not formatted or is damaged. |
+|F| Timeout | A timed operation took too long to complete. |
 
 
