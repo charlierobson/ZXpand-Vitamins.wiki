@@ -224,9 +224,9 @@ ZXPAND "verb noun arg arg ..."
 ```
 _Press shift-S in K mode – replaces ‘LPRINT’ command_
 
-This command is intended to provide a more expressive way of interacting with ZXpand+.
+__This command is intended to provide a more expressive way of interacting with ZXpand+. It is very early in the development of this command and so changes will occur.__
 
-The arguments are a combination of verb, noun and argument. Verbs and nouns are identified by at least 3 characters and may be abbreviated as such. Typically the verb describes a desired action, and the noun specifies the target of the action. Verbs are:
+The arguments are typically a combination of verb, noun and argument. Verbs and nouns are identified by at least 3 characters and may be abbreviated as such. Typically the verb describes a desired action, and the noun specifies the target of the action. Verbs are:
 
 * OPE[N]
 * PUT
@@ -234,6 +234,7 @@ The arguments are a combination of verb, noun and argument. Verbs and nouns are 
 * CLO[SE]
 * DEL[ETE]
 * REN[AME]
+
 
 |Verb|Noun|Args|Note|
 |----|----|----|----|
