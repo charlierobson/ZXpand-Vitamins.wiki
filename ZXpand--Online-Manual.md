@@ -247,3 +247,18 @@ The arguments are a combination of verb, noun and argument. Verbs and nouns are 
 #### Notes:  
 Unlike LOAD and SAVE, the .P extension is not assumed for DELete or RENaming. This is by design and is intended to provide a small amount of extra security.
 
+#### Examples:
+
+Write the data in A$ to the serial port:
+```
+ZXPAND "OPE SER"
+ZXPAND "PUT SER " + A$
+ZXPAND "CLO SER"
+```
+Write 100 bytes of data from memory to the serial port:
+```
+LOAD "MYDATA;30000"
+ZXPAND "OPE SER"
+ZXPAND "PUT SER *30000 100"
+ZXPAND "CLO SER"
+```
