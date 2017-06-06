@@ -164,3 +164,30 @@ To create a folder in the CWD you would issue the command:
 CAT “+dirname”
 ```
 Simple!
+---
+```
+LOAD
+LOAD "filename"
+LOAD "filename;X"
+LOAD "filename;address"
+LOAD ""
+```
+
+ LOAD will take data from the file with the specified name on the card and place it in memory. The basic LOAD command will work just as you expect. Specifying an empty name will invoke the tape loader as normal to allow you to load a program from cassette.
+
+ Some programs may require access to the printer routines (including commands such as LPRINT) or character table in ROM. These are unavailable when ZXpand is operating, so its overlay ROM must be temporarily disabled. Use the following command in this case:
+```
+LOAD "filename;X" 
+```
+Once the program is loaded full access to the internal system ROM is given. The overlay ROM remains disabled until the current session is ended with a hard reset (press and hold) or power cycle.
+
+ To put data into specific locations in memory you can use the following form: 
+```
+LOAD "filename;nnnnn"
+```
+Here nnnnn represents a decimal number specifying the target address.
+
+Folders other than the CWD can be specified.
+```
+LOAD "../GAMES/MAZOGS"
+```
