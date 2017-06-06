@@ -205,8 +205,8 @@ ___
 ```
 SAVE "filename"
 SAVE "filename;ssss,llll"
-SAVE "+…"
-SAVE ">..."
+SAVE "+filename"
+SAVE ">filename"
 ```
 
  SAVE writes data to the specified file on the card. As with the LOAD command, the basic SAVE invocation will do as you expect. You will not be able to SAVE to cassette tape, unless you have explicitly disabled the overlay ROM with a CONFIG “X” command or used the LOAD "filename;X" form to load your program.
