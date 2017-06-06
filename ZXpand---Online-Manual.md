@@ -323,14 +323,14 @@ ___
 In order to maintain compatibility across version revisions a number of fixed address 'entry vectors' exist in the ROM. These are primarily used for low level access to ZXpand functionality by machine code programmers, but some may be of use to BASIC programmers too.
 
 | Symbolic name | Address (decimal) | Address (hex) | Arguments | Notes |
-|--|--|--|--|--|
+|--|:--:|:--:|--|--|
 | api_zxpandcmd | 8178 | $1ff2 | | |
 | api_streamread | 8180 | $1ff4 | | |
-| api_responder | 8182 | $1ff6 | | |
-| api_fileop | 8184 | $1ff8 | | de = filename pointer, with optional start,length option; a = op. 0 = load, 7f = delete, ff = delete |
-| api_sendstring | 8186 | $1ffa | | de = high bit terminated string |
-| api_xfer | 8188 | $1ffc | | de = memory to xfer, l = len,  a = mode |
-| api_rdjoy | 8190 | $1ffe | | |
+| api_responder | 8182 | $1ff6 | | Waits until the previously started command has finished executing, A = error code |
+| api_fileop | 8184 | $1ff8 | DE = filename pointer, A = mode | mode $00: load, $7F: delete, $FF: save |
+| api_sendstring | 8186 | $1ffa | DE = high bit terminated string | |
+| api_xfer | 8188 | $1ffc | DE = memory to xfer, L = len, A = mode | mode = $00: read, $01: write |
+| api_rdjoy | 8190 | $1ffe | | Returns the raw joystick bit field in A, BC |
 
 ___
 ## ERROR CODES
