@@ -99,55 +99,63 @@ The CAT command without a parameter or an empty string will list the content of 
 
  Directories are identified by a following forward slash. 
 
-For example: CAT ""
-
-… might display:
+For example:
+```
+CAT ""
+```
+... might display:
 ```
 GAMES/
 UTILITY/
 MYPROG.P       11K
 ```
-CAT "GAMES" might then display:
+Subsequently typing:
+```
+CAT "GAMES"
+```
+... might then display:
 ```
 ../
 MAZOGS.P       15K
 3DMONST.P      13K
 ```
-To change the CWD you have 2 choices: the venerable CONFIG command or the new CAT variant. Prefixing the directory with ‘>’ implies ‘going to’ the directory. The following commands are equivalent.
-
+To change the CWD you prefix the directory name with ‘>’. This implies ‘going to’ the directory.
+```
 CAT “>GAMES”
-CONFIG "D=GAMES"
-
+```
 Having changed working directory then issuing one of the following commands:
-
+```
 CAT
 CAT ""
-
-…might show:
-
+```
+... might show:
+```
+../
 MAZOGS.P
 3DMONST.P
+```
+... and from there:
+```
+CAT "../UTILITY"
+```
+... would show the content of the folder but not change to it.
 
-…and from there:
-
-CAT "../UTILITIES"
-
-…does not change the CWD but would show the content of the folder.
-
-From firmware version 1.7 onward there is support for wildcards when CATting files. Wildcard operators are similar to those used in DOS.
+There is support for wildcards when CATting files. Wildcard operators are similar to those used in DOS.
 
 ‘*’ will match with any sequence of characters
 ‘?’ will match with a single character.
 
-CAT “ST*” will show all files beginning with ‘st’.
+CAT “ST*” will show all files beginning with ‘ST’.
 CAT “S?T*” will show all files having S & T as the 1st and 3rd characters.
 
 Wild cards may be used in conjunction with directory specifications.
-
-CAT “../GAMES/S/STAR*” will show all the star-based games in the sub-folder specified.
+```
+CAT “../GAMES/S/STAR*”
+```
+... will show all the star-based games in the sub-folder specified.
 
 To create a folder in the CWD you would issue the command:
-
+```
 CAT “+directory”
-
+```
 Simple!
