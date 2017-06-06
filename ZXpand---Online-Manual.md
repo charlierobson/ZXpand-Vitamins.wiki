@@ -1,7 +1,5 @@
 # ZXpand+
 
-## OVERVIEW
-
 The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and some clones. It provides the following features:
 
 * 32K of static RAM with software configurable mapping.
@@ -13,16 +11,19 @@ The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and 
 * Joystick and serial I/O via extension connector
 * Firmware update via SD card.
 
+___
 ## COMPATIBILITY
 
 The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers.  However, it is quite common to come across ZX81s which have been modified in some way and so it cannot be guaranteed that the ZXpand will work in all circumstances. It is usually possible to find a solution though.
 
 Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented due to the way the ZX81 video generation works.
 
+___
 ## WHAT DO I NEED
 
 The ZXpand comes ready to switch on and go. However, you will need a standard SD card to be able to store files.
 
+___
 ## GETTING STARTED
 
 Format an SD card - you can use any of the standard FAT format types: 12, 16 and 32 are supported. For Mac users, download the [SD Association formatter](https://www.sdcard.org/downloads/formatter_4/).
@@ -43,15 +44,15 @@ LOAD “MAZOGS”
 This will load (for example) the file MAZOGS.P. It is not normally necessary to add the .P extension, it is assumed.
 
 Once you have explored the joy of the 3D Monster Maze or the fields of the Fungaloids then kindly proceed to the command reference to see what else there is to play with!
----
----
+
+___
 ## COMMAND REFERENCE
 
 The built-in commands relating to the ZX printer have been replaced with those required to usefully operate the ZXpand interface. For example the CAT command replaces COPY - therefore to get CAT, you press the Z key in K mode.  
 
 If your program needs access to one of the original commands then you will need to disable the ZXpand's overlay ROM at LOAD time or by using the appropriate configuration option. More on that later.
 
----
+___
 ### CONFIG
 ```
 CONFIG
@@ -86,7 +87,7 @@ If MENU.P is not found, error 9 will be issued.
 
 Bit 6 controls the behaviour of space/break during program execution. With bit 6 set, behaviour is as normal. With bit 6 clear, you must press shift & space in order to break into the running BASIC code.
 
----
+___
 ### CAT
 ```
 CAT
@@ -170,7 +171,7 @@ CAT “+dirname”
 
 Simple!
 
----
+___
 ### LOAD
 ```
 LOAD
@@ -199,7 +200,7 @@ Folders other than the CWD can be specified.
 LOAD "../GAMES/MAZOGS"
 ```
 
----
+___
 ### SAVE
 ```
 SAVE "filename"
@@ -226,7 +227,7 @@ SAVE “>filespec”
 ```
 The ‘>’ prefix will unconditionally overwrite any existing file with the same name. 
 
----
+___
 ### ZXPAND
 ```
 ZXPAND "verb"
@@ -276,3 +277,55 @@ Write 100 bytes of data from memory to the serial port:
 30 ZXPAND "PUT SER *30000 100"
 40 ZXPAND "CLO SER"
 ```
+
+___
+## THE RESET BUTTON
+
+The reset button has different effects depending upon how it is pressed. The three available reset types are:
+
+* SOFT RESET
+   A short tap will reset the ZX81 only. The green LED will flash.
+* HARD RESET
+   A longer press, approximately 1.5 seconds, will reset the ZX81 and the interface controller. The green and red LEDs will flash. 
+* FACTORY RESET
+   A 5+ second press of the button will restore the content of the EEPROM to its factory default. The red LED will blink.
+
+___
+## FIRMWARE UPDATES
+
+Interface firmware updates are performed via the SD card boot loader. The firmware's binary image should be copied to a freshly formatted card. This is then inserted and the interface rebooted by executing a hard reset or power cycle. The yellow LED will come on and the green will flash. When the firmware has updated then the ZX81 will be reset.
+
+The firmware revision is displayed at power-on.
+
+The ZXpand+ contains some programmable logic in the form of a CPLD and this can also be updated in-place. Should the need arise then a file should placed on the SD card and the device rebooted. Because the main firmware is in charge of this process, rather than the space-limited bootloader, then the restrictions outlined above are not relevant.
+
+To determine which revision of overlay ROM you have, type 
+```
+PRINT PEEK 7679 / 10
+```
+This will yield a version something like ‘7.1’. Although not planned at this time it may become necessary to update the ROM. This should be easier than with the classic ZXpand as the code is stored in an EEPROM. It is not possible to update the code in place, however, as the chip does not support this. An external programmer is required but no eraser is necessary. If an update is desired then the chip can be returned to base for reprogramming or a new chip supplied for a minimum cost.
+
+___
+## ERROR CODES
+
+ERROR CODES
+
+The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
+
+|Code|Meaning|
+|--|--|
+|1| Disk error - the card file system is unreadable. This is fatal. |
+|2| Internal error - the card file system structures are inconsistent. Reset should fix this. |
+|3| Not ready - the card is not responding or no card is present. |
+|4| File not found - no such file exists. |
+|5| No path - no such directory exists. |
+|6| Invalid name - the specified name contains illegal characters. |
+|7| File is read only - an attempt has been made to open a read-only file for writing. |
+|8| File exists - an attempt was made to open a file for writing but the name is already used. |
+|9| Auto-boot menu not found - menu.p was not found. |
+|D| No file system - card is not formatted or is damaged. |
+|F| Timeout - a times operation took too long to complete. |
+
+___
+## SOUND
+
