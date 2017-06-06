@@ -341,10 +341,10 @@ In general ZXpand functions return a success error code of $40. ANDing the resul
    On return: result code in SPB is set accordingly  
 
    The printer buffer at 16444 is designated as the SPB. Its structure is as follows:  
-   16444 = (byte, in ) operation/mode  
+   16444 = (byte, in) operation/mode  
    16445 = (byte, out) result  
-   16446 = (byte, in ) xfer length (0 = 256)  
-   16447 = (word, in ) data pointer  
+   16446 = (byte, in) xfer length (0 = 256)  
+   16447 = (word, in) data pointer  
 
    Multiple operations may be combined into one call. Each bit in the operation code designates a possible action.
    Operations are open, read, wait and store. These are represented by bits 0..3 inclusive, respectively.
