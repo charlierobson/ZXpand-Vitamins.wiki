@@ -331,6 +331,21 @@ ZXpand often uses the high-bit terminated (HBT) string format where the string's
 
 * api_streamread
    8180, $1ff4
+   Perform streaming read operations.
+   On entry: Streaming parameter block (SPB) is set up appropriately
+   On return: result code in SPB is set accordingly
+
+;;  16444.b = operation
+;;  16445.b = result
+;;  16446.b = xfer length (0 = 256)
+;;  16447.w = date pointer
+;;
+;; operation codes
+;; bit | meaning
+;;  0    open
+;;  1    read
+;;  2    wait
+;;  3    store
 
 * api_responder 
    8182, $1ff6  
