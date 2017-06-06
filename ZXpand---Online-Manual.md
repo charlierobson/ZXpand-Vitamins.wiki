@@ -328,13 +328,13 @@ ZXpand often uses the high-bit terminated (HBT) string format where the string's
 
 In general ZXpand functions return a success error code of $40. ANDing the result with $3F will yield the same code as the BASIC error codes, or 0 as OK.
 
-* api_zxpandcmd
+* api_zxpandcmd  
    8178, $1ff2  
    This is the handler routine for the ZXPAND command. Anything it can do, you can do here.
    On entry: DE -> HBT command string. See ZXPAND command description.
    On return: All went well. Otherwise program will quit with error.
 
-* api_streamread
+* api_streamread  
    8180, $1ff4  
    Perform composite streaming read operations on blocks of up to 256 bytes.  
    On entry: Streaming parameter block (SPB) is set up appropriately  
@@ -349,28 +349,28 @@ In general ZXpand functions return a success error code of $40. ANDing the resul
    Multiple operations may be combined into one call. Each bit in the operation code designates a possible action.
    Operations are open, read, wait and store. These are represented by bits 0..3 inclusive, respectively.
 
-* api_responder 
+* api_responder  
    8182, $1ff6  
    Waits until a previously executed command has finished.  
    On return: A = error code
 
-* api_fileop
+* api_fileop  
    8184, $1ff8  
    Performs a file operation.  
    On entry: DE -> HBT filename string, A = mode ($00 = load, $7F = delete, $FF = save)
    On return: A = error code
 
-* api_sendstring
+* api_sendstring  
    8186, $1ffa  
    Writes a string to ZXpand.  
    On entry: DE -> HBT terminated string, or 0 to send an empty string
 
-* api_xfer
+* api_xfer  
    8188, $1ffc  
    Transfer data to/from ZXpand.  
    On entry: DE -> memory buffer, L = byte count, A = mode ($00 = read from ZXpand, $01 = write to ZXpand)
 
-* api_rdjoy
+* api_rdjoy  
    8190, $1ffe  
    Reads the joystick. Usable from basic. See notes below.
    On return: A, BC = joystick data
