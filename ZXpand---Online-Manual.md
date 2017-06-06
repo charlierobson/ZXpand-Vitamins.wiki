@@ -43,7 +43,8 @@ LOAD “MAZOGS”
 This will load (for example) the file MAZOGS.P. It is not normally necessary to add the .P extension, it is assumed.
 
 Once you have explored the joy of the 3D Monster Maze or the fields of the Fungaloids then kindly proceed to the command reference to see what else there is to play with!
-
+---
+---
 ## COMMAND REFERENCE
 
 The built-in commands relating to the ZX printer have been replaced with those required to usefully operate the ZXpand interface. For example the CAT command replaces COPY - therefore to get CAT, you press the Z key in K mode.  
