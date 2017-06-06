@@ -83,3 +83,71 @@ Bit 7 controls whether shift enables or disables auto-booting of a program calle
 If MENU.P is not found, error 9 will be issued. 
 
 Bit 6 controls the behaviour of space/break during program execution. With bit 6 set, behaviour is as normal. With bit 6 clear, you must press shift & space in order to break into the running BASIC code.
+
+```
+CAT
+CAT ""
+CAT "directory"
+CAT ">directory"
+CAT "+directory"
+```
+_Press Z in K mode - replaces ‘COPY’ command_
+
+ It is sometimes useful to know what files are available on the card. The CAT command will do this. It can also be used for directory navigation.
+
+The CAT command without a parameter or an empty string will list the content of the current working directory (CWD).  To list the content of directories relative to this then you must specify the path as you might for a DOS based system.
+
+ Directories are identified by a following forward slash. 
+
+For example: CAT ""
+
+… might display:
+```
+GAMES/
+UTILITY/
+MYPROG.P       11K
+```
+CAT "GAMES" might then display:
+```
+../
+MAZOGS.P       15K
+3DMONST.P      13K
+```
+To change the CWD you have 2 choices: the venerable CONFIG command or the new CAT variant. Prefixing the directory with ‘>’ implies ‘going to’ the directory. The following commands are equivalent.
+
+CAT “>GAMES”
+CONFIG "D=GAMES"
+
+Having changed working directory then issuing one of the following commands:
+
+CAT
+CAT ""
+
+…might show:
+
+MAZOGS.P
+3DMONST.P
+
+…and from there:
+
+CAT "../UTILITIES"
+
+…does not change the CWD but would show the content of the folder.
+
+From firmware version 1.7 onward there is support for wildcards when CATting files. Wildcard operators are similar to those used in DOS.
+
+‘*’ will match with any sequence of characters
+‘?’ will match with a single character.
+
+CAT “ST*” will show all files beginning with ‘st’.
+CAT “S?T*” will show all files having S & T as the 1st and 3rd characters.
+
+Wild cards may be used in conjunction with directory specifications.
+
+CAT “../GAMES/S/STAR*” will show all the star-based games in the sub-folder specified.
+
+To create a folder in the CWD you would issue the command:
+
+CAT “+directory”
+
+Simple!
