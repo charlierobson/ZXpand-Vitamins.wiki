@@ -346,11 +346,11 @@ ZXpand often uses the high-bit terminated (HBT) string format where the string's
 * api_sendstring
    8186, $1ffa  
    Writes a string to ZXpand.  
-   On entry: DE -> HBT terminated string
+   On entry: DE -> HBT terminated string, or 0 to send an empty string
 
 * api_xfer
    8188, $1ffc  
-   Transfer data to/from ZXpand  
+   Transfer data to/from ZXpand.  
    On entry: DE -> memory buffer, L = byte count, A = mode ($00 = read from ZXpand, $01 = write to ZXpand)
 
 * api_rdjoy
@@ -377,7 +377,9 @@ Each bit in the variable J, as used in the example above, represents a direction
 Unfortunately ZX81 BASIC lacks bitwise operators, so decoding this value may be tedious. A better way to get joystick input in BASIC is to use the INKEY$ integration. Refer back to the CONFIG-J command.
 
 ___
-## JOYSTICK CONNECTOR
+## JOYSTICK/SERIAL EXPANSION CONNECTOR PINOUT
+
+As well as joystick connections the expansion connection also exposes 5 & 3.3 voltses, and 5V TTL serial lines. The joystick lines are general purpose TTL IO and can potentially be used for directly interfacing with other 5V digital signals.
 
 |Pin|Function|
 |:-:|---|
