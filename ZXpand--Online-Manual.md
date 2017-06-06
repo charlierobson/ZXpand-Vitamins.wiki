@@ -142,11 +142,16 @@ CAT "../UTILITY"
 
 There is support for wildcards when CATting files. Wildcard operators are similar to those used in DOS.
 
-‘*’ will match with any sequence of characters
+‘*’ will match with any sequence of characters  
 ‘?’ will match with a single character.
-
-CAT “ST*” will show all files beginning with ‘ST’.
-CAT “S?T*” will show all files having S & T as the 1st and 3rd characters.
+```
+CAT “ST*”
+```
+... will show all files beginning with ‘ST’.  
+```
+CAT “S?T*”
+```
+... will show all files having S & T as the 1st and 3rd characters.
 
 Wild cards may be used in conjunction with directory specifications.
 ```
@@ -156,6 +161,6 @@ CAT “../GAMES/S/STAR*”
 
 To create a folder in the CWD you would issue the command:
 ```
-CAT “+directory”
+CAT “+dirname”
 ```
 Simple!
