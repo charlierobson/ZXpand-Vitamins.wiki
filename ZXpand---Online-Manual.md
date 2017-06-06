@@ -5,10 +5,10 @@ The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and 
 * 32K of static RAM with software configurable mapping.
 * SD/MMC card storage with transparent LOAD/SAVE integration.
 * New support commands in an overlay ROM for instant availability.
-* Support for all common software based high resolution systems.
+* Support for common software based high resolution systems.
 * A reset button to save wear on the power jack connection.
-* AY/Yamaha sound chip
-* Joystick and serial I/O via extension connector
+* AY/YM sound chip.
+* Joystick and serial I/O via extension connector.
 * Firmware update via SD card.
 
 ___
@@ -17,6 +17,8 @@ ___
 The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers.  However, it is quite common to come across ZX81s which have been modified in some way and so it cannot be guaranteed that the ZXpand will work in all circumstances. It is usually possible to find a solution though.
 
 Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented due to the way the ZX81 video generation works.
+
+The plus is backwards compatible at a software level with the classic ZXpand. It is intended that where possible any innovations are back-ported to the classic model.
 
 ___
 ## WHAT DO I NEED
