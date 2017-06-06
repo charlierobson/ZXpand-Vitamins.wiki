@@ -326,26 +326,28 @@ These API functions represent a small subset of ZXpand functionality, and were d
 
 ZXpand often uses the high-bit terminated (HBT) string format where the string's end is marked by a byte having its top bit set. This was adopted because the BASIC integration made it a convenient choice. Some strings however may be better represented by storing a length along with the data. This is most likely the case when it comes to transferring serial data where a string may be arbitrary bytes rather than alphanumeric characters. These length-prefixed buffers (LPB) are used in the streaming APIs.
 
+In general ZXpand functions return a success error code of $40. ANDing the result with $3F will yield the same code as the BASIC error codes, or 0 as OK.
+
 * api_zxpandcmd
-   8178, $1ff2
+   8178, $1ff2  
+   This is the handler routine for the ZXPAND command. Anything it can do, you can do here.
+   On entry: DE -> HBT command string. See ZXPAND command description.
+   On return: All went well. Otherwise program will quit with error.
 
 * api_streamread
-   8180, $1ff4
-   Perform streaming read operations.
-   On entry: Streaming parameter block (SPB) is set up appropriately
-   On return: result code in SPB is set accordingly
+   8180, $1ff4  
+   Perform composite streaming read operations on blocks of up to 256 bytes.  
+   On entry: Streaming parameter block (SPB) is set up appropriately  
+   On return: result code in SPB is set accordingly  
 
-;;  16444.b = operation
-;;  16445.b = result
-;;  16446.b = xfer length (0 = 256)
-;;  16447.w = date pointer
-;;
-;; operation codes
-;; bit | meaning
-;;  0    open
-;;  1    read
-;;  2    wait
-;;  3    store
+   The printer buffer at 16444 is designated as the SPB. Its structure is as follows:  
+   16444.b = (in) operation/mode  
+   16445.b = (out) result  
+   16446.b = (in) xfer length (0 = 256)  
+   16447.w = (in) data pointer  
+
+   Multiple operations may be combined into one call. Each bit in the operation code designates a possible action.
+   Operations are open, read, wait and store. These are represented by bits 0..3 inclusive, respectively.
 
 * api_responder 
    8182, $1ff6  
@@ -410,7 +412,7 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 |10| 3V3 |
 
 ___
-## ERROR CODES
+## BASIC ERROR CODES
 
 The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
 
