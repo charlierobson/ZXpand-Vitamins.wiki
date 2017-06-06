@@ -377,6 +377,22 @@ Each bit in the variable J, as used in the example above, represents a direction
 Unfortunately ZX81 BASIC lacks bitwise operators, so decoding this value may be tedious. A better way to get joystick input in BASIC is to use the INKEY$ integration. Refer back to the CONFIG-J command.
 
 ___
+## JOYSTICK CONNECTOR
+
+|Pin|Function|
+|:-:|---|
+|1| Up |
+|2| Fire |
+|3| Down |
+|4| 5V0 |
+|5| Left |
+|6| GND |
+|7| Right |
+|8| RX |
+|9| TX |
+|10| 3V3 |
+
+___
 ## ERROR CODES
 
 The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
