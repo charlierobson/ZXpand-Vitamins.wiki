@@ -50,6 +50,8 @@ The built-in commands relating to the ZX printer have been replaced with those r
 
 If your program needs access to one of the original commands then you will need to disable the ZXpand's overlay ROM at LOAD time or by using the appropriate configuration option. More on that later.
 
+---
+### CONFIG
 ```
 CONFIG
 CONFIG "x"
@@ -83,6 +85,8 @@ If MENU.P is not found, error 9 will be issued.
 
 Bit 6 controls the behaviour of space/break during program execution. With bit 6 set, behaviour is as normal. With bit 6 clear, you must press shift & space in order to break into the running BASIC code.
 
+---
+### CAT
 ```
 CAT
 CAT ""
@@ -162,8 +166,11 @@ To create a folder in the CWD you would issue the command:
 ```
 CAT “+dirname”
 ```
+
 Simple!
+
 ---
+### LOAD
 ```
 LOAD
 LOAD "filename"
@@ -191,6 +198,8 @@ Folders other than the CWD can be specified.
 LOAD "../GAMES/MAZOGS"
 ```
 
+---
+### SAVE
 ```
 SAVE "filename"
 SAVE "filename;ssss,llll"
@@ -216,6 +225,8 @@ SAVE “>filespec”
 ```
 The ‘>’ prefix will unconditionally overwrite any existing file with the same name. 
 
+---
+### ZXPAND
 ```
 ZXPAND "verb"
 ZXPAND "verb arg arg ..."
