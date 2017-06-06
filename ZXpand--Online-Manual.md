@@ -69,11 +69,10 @@ Parameters to the command and their effects are:
 | “M=H” | Sets the 'High' RAM mapping, 16-48K. See notes below. |
 | "M" | Displays the RAM mapping configuration, one of 8-40K or 16-48K. |
 | "X" | Disables the overlay ROM until next reset. |
-| "C=xx" | Sets the configuration byte's value, where xx is a 2 digit hexadecimal value |
+| "C=xx" | Sets the configuration byte's value, where xx is a 2 digit hexadecimal value, See notes below. |
 | "C" | Displays the configuration byte's value as a 2 digit hexadecimal value. See notes below. |
 
-### Notes: 
-
+#### Notes:  
 The RAM address mapping set by CONFIG-M is preserved in the interface's EEPROM until it is next changed or a factory reset is performed. Some hi-res programs expect RAM in the 8-16K area. These are usually identified as using the ‘WRX’ scheme. Most 32K programs expect a continuous memory block from 16-48K.
 
 Configuration bits are used to specify certain operating modes of the ZX81. The bits are combined into the configuration byte. 
@@ -217,4 +216,21 @@ SAVE “>filespec”
 ```
 The ‘>’ prefix will unconditionally overwrite any existing file with the same name. 
 
+```
+ZXPAND "verb"
+ZXPAND "verb noun"
+ZXPAND "verb noun args"
+```
+_Press shift-S in K mode – replaces ‘LPRINT’ command_
+
+This command is, as of firmware 1.x, still taking shape. It is intended that it will provide a more expressive way of interacting with ZXpand+.
+
+The arguments are a combination of verb, noun and argument.
+
+|Verb|Noun|Args|
+| DEL[ETE] | | Path to file. See note. |
+| REN[AME] | | Path to file 1, Path to file 2. See notes below. |
+
+#### Notes:  
+Unlike LOAD and SAVE, the .P extension is not assumed for DELete or RENaming. This is by design and is intended to provide a small amount of extra security.
 
