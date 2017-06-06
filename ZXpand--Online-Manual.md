@@ -55,7 +55,7 @@ CONFIG
 CONFIG "x"
 CONFIG "x=y"
 ```
-(Press shift-G in K mode – replaces ‘LLIST’ command)
+_Press shift-G in K mode – replaces ‘LLIST’ command_
 
 The CONFIG command is used to configure the ZXpand interface and how the ZX81 works with it. As the working of some programs and commands is affected by how the interface is set up, this will be dealt with first.
 
