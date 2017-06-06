@@ -185,9 +185,36 @@ Once the program is loaded full access to the internal system ROM is given. The 
 ```
 LOAD "filename;nnnnn"
 ```
-Here nnnnn represents a decimal number specifying the target address.
+... where nnnnn represents a decimal number specifying the target address.
 
 Folders other than the CWD can be specified.
 ```
 LOAD "../GAMES/MAZOGS"
 ```
+
+```
+SAVE "filename"
+SAVE "filename;ssss,llll"
+SAVE "+…"
+SAVE ">..."
+```
+
+ SAVE writes data to the specified file on the card. As with the LOAD command, the basic SAVE invocation will do as you expect. You will not be able to SAVE to cassette tape, unless you have explicitly disabled the overlay ROM with a CONFIG “X” command or used the LOAD "filename;X" form to load your program.
+
+An alternate form of the command is used to save a specific memory location to the card, with a start address specified by ssss, and a length of llll bytes.
+```
+SAVE "filename;0,8192" 
+```
+This would, for example, save the content of the overlay ROM to the desired file.
+
+Options exist to control how existing files are treated when SAVEing. Similar to the CAT command, the characters ‘>’ and ‘+’ modify the SAVE behaviour. 
+```
+SAVE “+filespec”
+```
+Prefixing any valid SAVE specification with ‘+’ will rename any existing file with the same name with a .BAK extension. If the backup file already exists, however, then an error will be generated.
+```
+SAVE “>filespec”
+```
+The ‘>’ prefix will unconditionally overwrite any existing file with the same name. 
+
+
