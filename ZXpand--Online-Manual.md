@@ -1,1 +1,85 @@
-Welcome to the ZXpand-Vitamins wiki!
+# ZXpand+
+
+## OVERVIEW
+
+The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and some clones. It provides the following features:
+
+* 32K of static RAM with software configurable mapping.
+* SD/MMC card storage with transparent LOAD/SAVE integration.
+* New support commands in an overlay ROM for instant availability.
+* Support for all common software based high resolution systems.
+* A reset button to save wear on the power jack connection.
+* AY/Yamaha sound chip
+* Joystick and serial I/O via extension connector
+* Firmware update via SD card.
+
+## COMPATIBILITY
+
+The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers.  However, it is quite common to come across ZX81s which have been modified in some way and so it cannot be guaranteed that the ZXpand will work in all circumstances. It is usually possible to find a solution though.
+
+Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented due to the way the ZX81 video generation works.
+
+## WHAT DO I NEED
+
+The ZXpand comes ready to switch on and go. However, you will need a standard SD card to be able to store files.
+
+## GETTING STARTED
+
+Format an SD card - you can use any of the standard FAT format types: 12, 16 and 32 are supported. For Mac users, download the [SD Association formatter](https://www.sdcard.org/downloads/formatter_4/).
+
+Once formatted, you can save some ZX81 programs to it. These are widely available around the internet. They typically have the extension ‘.P’.  If you come across files with the .81 extension, these should be renamed – the formats are identical.
+
+Because of program space restrictions in the firmware long filenames are not supported. Filenames should use a maximum of 8 characters, followed by the extension, A.K.A DOS short name standard.
+
+You may want to organise your files on the card by creating directories, again using a maximum of 8 characters maximum in the name, and putting a few files in each. The ZX81 was never designed to make use of a file system and this should make finding the file you want much easier.
+
+Connect the ZXpand to your computer, insert the SD card and switch on.
+
+Enter the command:  
+```
+LOAD “MAZOGS”
+```
+
+This will load (for example) the file MAZOGS.P. It is not normally necessary to add the .P extension, it is assumed.
+
+Once you have explored the joy of the 3D Monster Maze or the fields of the Fungaloids then kindly proceed to the command reference to see what else there is to play with!
+
+## COMMAND REFERENCE
+
+The built-in commands relating to the ZX printer have been replaced with those required to usefully operate the ZXpand interface. For example the CAT command replaces COPY - therefore to get CAT, you press the Z key in K mode.  
+
+If your program needs access to one of the original commands then you will need to disable the ZXpand's overlay ROM at LOAD time or by using the appropriate configuration option. More on that later.
+
+```
+CONFIG
+CONFIG "x"
+CONFIG "x=y"
+```
+(Press shift-G in K mode – replaces ‘LLIST’ command)
+
+The CONFIG command is used to configure the ZXpand interface and how the ZX81 works with it. As the working of some programs and commands is affected by how the interface is set up, this will be dealt with first.
+
+Parameters to the command and their effects are:
+
+| Parameter | Function |
+| --------- |----------|
+| "V" | Displays the interface's firmware version string |
+| "R=nnnnn" | Sets RAMTOP to the specified decimal value nnnnn and executes NEW. |
+| “M=L” | Sets the 'Low' RAM mapping, 8-40K. See notes below. |
+| “M=H” | Sets the 'High' RAM mapping, 16-48K. See notes below. |
+| "M" | Displays the RAM mapping configuration, one of 8-40K or 16-48K. |
+| "X" | Disables the overlay ROM until next reset. |
+| "C=xx" | Sets the configuration byte's value, where xx is a 2 digit hexadecimal value |
+| "C" | Displays the configuration byte's value as a 2 digit hexadecimal value. See notes below. |
+
+### Notes: 
+
+The RAM address mapping set by CONFIG-M is preserved in the interface's EEPROM until it is next changed or a factory reset is performed. Some hi-res programs expect RAM in the 8-16K area. These are usually identified as using the ‘WRX’ scheme. Most 32K programs expect a continuous memory block from 16-48K.
+
+Configuration bits are used to specify certain operating modes of the ZX81. The bits are combined into the configuration byte. 
+
+Bit 7 controls whether shift enables or disables auto-booting of a program called MENU.P. When the bit is set then shift is required. This is default behaviour. Clearing bit 7 will auto-boot unless shift is held. This mode can be very useful for exhibitions or power station control type applications.
+
+If MENU.P is not found, error 9 will be issued. 
+
+Bit 6 controls the behaviour of space/break during program execution. With bit 6 set, behaviour is as normal. With bit 6 clear, you must press shift & space in order to break into the running BASIC code.
