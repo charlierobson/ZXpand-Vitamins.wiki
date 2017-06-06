@@ -328,49 +328,49 @@ ZXpand often uses the high-bit terminated (HBT) string format where the string's
 
 In general ZXpand functions return a success error code of $40. ANDing the result with $3F will yield the same code as the BASIC error codes, or 0 as OK.
 
-* api_zxpandcmd  
+* API_ZXPANDCMD  
    8178, $1ff2  
    This is the handler routine for the ZXPAND command. Anything it can do, you can do here.
    On entry: DE -> HBT command string. See ZXPAND command description.
    On return: All went well. Otherwise program will quit with error.
 
-* api_streamread  
+* API_STREAMREAD  
    8180, $1ff4  
-   Perform composite streaming read operations on blocks of up to 256 bytes.  
+   Perform composite streaming read operations on blocks of up to 256 bytes. Usable from BASIC.  
    On entry: Streaming parameter block (SPB) is set up appropriately  
    On return: result code in SPB is set accordingly  
 
    The printer buffer at 16444 is designated as the SPB. Its structure is as follows:  
-   16444.b = (in) operation/mode  
-   16445.b = (out) result  
-   16446.b = (in) xfer length (0 = 256)  
-   16447.w = (in) data pointer  
+   16444 = (byte,  in) operation/mode  
+   16445 = (byte, out) result  
+   16446 = (byte,  in) xfer length (0 = 256)  
+   16447 = (word,  in) data pointer  
 
    Multiple operations may be combined into one call. Each bit in the operation code designates a possible action.
    Operations are open, read, wait and store. These are represented by bits 0..3 inclusive, respectively.
 
-* api_responder  
+* API_RESPONSE  
    8182, $1ff6  
    Waits until a previously executed command has finished.  
    On return: A = error code
 
-* api_fileop  
+* API_FILEOP  
    8184, $1ff8  
    Performs a file operation.  
    On entry: DE -> HBT filename string, A = mode ($00 = load, $7F = delete, $FF = save)
    On return: A = error code
 
-* api_sendstring  
+* API_SENDSTRING  
    8186, $1ffa  
    Writes a string to ZXpand.  
    On entry: DE -> HBT terminated string, or 0 to send an empty string
 
-* api_xfer  
+* API_XFER  
    8188, $1ffc  
    Transfer data to/from ZXpand.  
    On entry: DE -> memory buffer, L = byte count, A = mode ($00 = read from ZXpand, $01 = write to ZXpand)
 
-* api_rdjoy  
+* API_RDJOY  
    8190, $1ffe  
    Reads the joystick. Usable from basic. See notes below.
    On return: A, BC = joystick data
