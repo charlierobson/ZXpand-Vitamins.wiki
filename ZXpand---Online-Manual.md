@@ -172,12 +172,9 @@ To create a folder in the CWD you would issue the command:
 CAT “+dirname”
 ```
 
-Simple!
-
 ___
 ### LOAD
 ```
-LOAD
 LOAD "filename"
 LOAD "filename;X"
 LOAD "filename;address"
