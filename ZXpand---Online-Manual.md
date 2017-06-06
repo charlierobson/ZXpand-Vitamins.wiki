@@ -308,8 +308,6 @@ This will yield a version something like ‘7.1’. Although not planned at this
 ___
 ## ERROR CODES
 
-ERROR CODES
-
 The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
 
 |Code|Meaning|
