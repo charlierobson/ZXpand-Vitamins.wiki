@@ -218,19 +218,31 @@ The ‘>’ prefix will unconditionally overwrite any existing file with the sam
 
 ```
 ZXPAND "verb"
+ZXPAND "verb arg arg ..."
 ZXPAND "verb noun"
-ZXPAND "verb noun args"
+ZXPAND "verb noun arg arg ..."
 ```
 _Press shift-S in K mode – replaces ‘LPRINT’ command_
 
-This command is, as of firmware 1.x, still taking shape. It is intended that it will provide a more expressive way of interacting with ZXpand+.
+This command is intended to provide a more expressive way of interacting with ZXpand+.
 
-The arguments are a combination of verb, noun and argument.
+The arguments are a combination of verb, noun and argument. Verbs and nouns are identified by at least 3 characters and may be abbreviated as such. Typically the verb describes a desired action, and the noun specifies the target of the action. Verbs are:
 
-|Verb|Noun|Args|
-|----|----|----|
-| DEL[ETE] | | Path to file. See note. |
-| REN[AME] | | Path to file 1, Path to file 2. See notes below. |
+* OPE[N]
+* PUT
+* GET
+* CLO[SE]
+* DEL[ETE]
+* REN[AME]
+
+|Verb|Noun|Args|Note|
+|----|----|----|----|
+| DEL[ETE] | | path | See extended note below. |
+| REN[AME] | | path1 path2 | See extended note below. |
+| OPE[N] | SER[IAL] | | Opens the serial device for IO at at 38400,8,n,1. |
+| PUT | SER[IAL] | text | Puts the supplied text to the serial port. |
+| PUT | SER[IAL] | *nnnnn lll | Puts lll bytes of data from memory address nnnnn to the serial port. |
+| CLO[SE] | SER[IAL] |  | Closes off the serial port. |
 
 #### Notes:  
 Unlike LOAD and SAVE, the .P extension is not assumed for DELete or RENaming. This is by design and is intended to provide a small amount of extra security.
