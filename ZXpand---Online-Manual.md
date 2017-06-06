@@ -75,6 +75,7 @@ Parameters to the command and their effects are:
 | "X" | Disables the overlay ROM until next reset. |
 | "C=xx" | Sets the configuration byte's value, where xx is a 2 digit hexadecimal value, See notes below. |
 | "C" | Displays the configuration byte's value as a 2 digit hexadecimal value. See notes below. |
+| "J=udlrf" | Controls which keys are to be emulated by the joystick when using INKEY$. See notes below. |
 
 #### Notes:  
 The RAM address mapping set by CONFIG-M is preserved in the interface's EEPROM until it is next changed or a factory reset is performed. Some hi-res programs expect RAM in the 8-16K area. These are usually identified as using the ‘WRX’ scheme. Most 32K programs expect a continuous memory block from 16-48K.
@@ -86,6 +87,8 @@ Bit 7 controls whether shift enables or disables auto-booting of a program calle
 If MENU.P is not found, error 9 will be issued. 
 
 Bit 6 controls the behaviour of space/break during program execution. With bit 6 set, behaviour is as normal. With bit 6 clear, you must press shift & space in order to break into the running BASIC code.
+
+INKEY$ can be used to detect the 4 ordinal directions of an attached joystick. No diagonals are usable at this time. The default joystick codes are 6, 7, 5, 8 and 0 which map to the cursor directions.
 
 ___
 ### CAT
@@ -320,17 +323,61 @@ Information relating to the programming of this chip is beyond the scope of this
 ___
 ## ROM FUNCTION ENTRY VECTORS
 
-In order to maintain compatibility across version revisions a number of fixed address 'entry vectors' exist in the ROM. These are primarily used for low level access to ZXpand functionality by machine code programmers, but some may be of use to BASIC programmers too.
+In order to maintain compatibility across version revisions a number of fixed address 'entry vectors' exist in the ROM. The vectors are primarily to insulate programmers from the nasty matter of calling code from the ROM, allowing updates and innovations to occur without breaking programs in the future.
 
-| Symbolic name | Address (decimal) | Address (hex) | Arguments | Notes |
-|--|:--:|:--:|--|--|
-| api_zxpandcmd | 8178 | $1ff2 | | |
-| api_streamread | 8180 | $1ff4 | | |
-| api_responder | 8182 | $1ff6 | | Waits until the previously started command has finished executing, A = error code |
-| api_fileop | 8184 | $1ff8 | DE = filename pointer, A = mode | mode $00: load, $7F: delete, $FF: save |
-| api_sendstring | 8186 | $1ffa | DE = high bit terminated string | |
-| api_xfer | 8188 | $1ffc | DE = memory to xfer, L = len, A = mode | mode = $00: read, $01: write |
-| api_rdjoy | 8190 | $1ffe | | Returns the raw joystick bit field in A, BC |
+These API functions represent a small subset of ZXpand functionality, and were designed to provide a clean way to manage some of the auxiliary matters of interfacing, such as waiting for commands to finish or transferring buffers of data. The actual mechanics of executing commands is left to the programmer as there would have been too many API calls if every feature were to be wrapped. The essential mechanisms of command execution will not change as they are dictated by hardware, and therefore are safe to code directly. Where breaking changes might occur care will be taken to maintain backward compatibility.
+
+ZXpand often uses the high-bit terminated (HBT) string format where the string's end is marked by a byte having its top bit set. This was adopted because the BASIC integration made it a convenient choice. Some strings however may be better represented by storing a length along with the data. This is most likely the case when it comes to transferring serial data where a string may be arbitrary bytes rather than alphanumeric characters. These length-prefixed buffers (LPB) are used in the streaming APIs.
+
+* api_zxpandcmd
+   8178, $1ff2
+
+* api_streamread
+   8180, $1ff4
+
+* api_responder 
+   8182, $1ff6  
+   Waits until a previously executed command has finished.  
+   On return: A = error code
+
+* api_fileop
+   8184, $1ff8  
+   Performs a file operation.  
+   On entry: DE -> HBT filename string, A = mode ($00 = load, $7F = delete, $FF = save)
+   On return: A = error code
+
+* api_sendstring
+   8186, $1ffa  
+   Writes a string to ZXpand.  
+   On entry: DE -> HBT terminated string
+
+* api_xfer
+   8188, $1ffc  
+   Transfer data to/from ZXpand  
+   On entry: DE -> memory buffer, L = byte count, A = mode ($00 = read from ZXpand, $01 = write to ZXpand)
+
+* api_rdjoy
+   8190, $1ffe  
+   Reads the joystick. Usable from basic. See notes below.
+   On return: A, BC = joystick data
+
+##### Notes:
+
+One way to read the joystick data from BASIC is by using the following code:
+```
+LET J = USR(8190)
+```
+Each bit in the variable J, as used in the example above, represents a direction or button.
+
+|Bit|Meaning|
+|:-:|-------|
+|7| up/forward |
+|6| down/back |
+|5| left |
+|4| right |
+|3| fire |
+
+Unfortunately ZX81 BASIC lacks bitwise operators, so decoding this value may be tedious. A better way to get joystick input in BASIC is to use the INKEY$ integration. Refer back to the CONFIG-J command.
 
 ___
 ## ERROR CODES
