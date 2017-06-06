@@ -251,14 +251,15 @@ Unlike LOAD and SAVE, the .P extension is not assumed for DELete or RENaming. Th
 
 Write the data in A$ to the serial port:
 ```
-ZXPAND "OPE SER"
-ZXPAND "PUT SER " + A$
-ZXPAND "CLO SER"
+10 INPUT A$
+20 ZXPAND "OPE SER"
+30 ZXPAND "PUT SER " + A$
+40 ZXPAND "CLO SER"
 ```
 Write 100 bytes of data from memory to the serial port:
 ```
-LOAD "MYDATA;30000"
-ZXPAND "OPE SER"
-ZXPAND "PUT SER *30000 100"
-ZXPAND "CLO SER"
+10 LOAD "MYDATA;30000"
+20 ZXPAND "OPE SER"
+30 ZXPAND "PUT SER *30000 100"
+40 ZXPAND "CLO SER"
 ```
