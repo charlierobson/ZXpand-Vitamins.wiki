@@ -228,6 +228,7 @@ This command is, as of firmware 1.x, still taking shape. It is intended that it 
 The arguments are a combination of verb, noun and argument.
 
 |Verb|Noun|Args|
+|----|----|----|
 | DEL[ETE] | | Path to file. See note. |
 | REN[AME] | | Path to file 1, Path to file 2. See notes below. |
 
