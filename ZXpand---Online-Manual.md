@@ -306,6 +306,21 @@ PRINT PEEK 7679 / 10
 This will yield a version something like ‘7.1’. Although not planned at this time it may become necessary to update the ROM. This should be easier than with the classic ZXpand as the code is stored in an EEPROM. It is not possible to update the code in place, however, as the chip does not support this. An external programmer is required but no eraser is necessary. If an update is desired then the chip can be returned to base for reprogramming or a new chip supplied for a minimum cost.
 
 ___
+## SOUND HARDWARE
+
+The on-board AY/YM chip is addressed using the same port number pairs as the de-facto standard ZON-X interface, namely $CF & $0F or $DF & $1F. Unlike ZON-X, however, these port addresses are fully decoded. 
+
+$CF/$DF are the register number latches,  
+$0F/$1F are the data latches
+
+Turbo-AY is possible with the addition of an inexpensive circuit board and additional AY/YM chip.
+
+Information relating to the programming of this chip is beyond the scope of this document. Many online resources are available however, not least [the ZON-X manual](https://k1.spdns.de/Vintage/Sinclair/82/Peripherals/Bi-Pak%20ZON%20X%20Sound%20Module/ZON%20X%20Manual/) which contains much relevant information.
+
+___
+## ROM FUNCTION ENTRY VECTORS
+
+___
 ## ERROR CODES
 
 The interface can report the following errors. They are shown in inverse video to distinguish them from standard system report codes.
@@ -324,6 +339,4 @@ The interface can report the following errors. They are shown in inverse video t
 |D| No file system - card is not formatted or is damaged. |
 |F| Timeout - a times operation took too long to complete. |
 
-___
-## SOUND
 
