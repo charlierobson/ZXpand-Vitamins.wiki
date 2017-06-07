@@ -61,4 +61,6 @@ For ZXpand classic, use the following connections, which will need to be soldere
 |26|RX|
 |31|GND|
 
+For those of a more visual nature here is some visual.
+
 ![classic serial connections](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxp-classic-serial.png)
