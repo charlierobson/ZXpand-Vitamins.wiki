@@ -12,7 +12,7 @@ The zeddy's screen will blank and the green LED on the zxpand will flash rapidly
 
 ## RUNNING THE SERIAL SERVER
 
-A cross-platform executable suitable for running under the MONO runtime should be downloaded from [the serial-server repository](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-server). It can be run directly on Windows, or using MONO on Mac or Linux boxes. The C# source is in the same folder, in case you fancy making changes or improvements. If you're downloading it I assume you know how to compile it.
+A cross-platform executable suitable for running directly on Windows or under the MONO runtime on LInux/Mac should be downloaded from [the serial-server repository](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-server). The C# source is in the same folder, in case you fancy making changes or improvements or don't like to run code you haven't compiled yourself. If you're downloading it I assume you know how to compile it. Hint: MONO ;)
 
 Invocation:
 ```
@@ -36,8 +36,8 @@ Server running.
  T  40, 256 -> $8000
  T  41, 256 -> $740C
  T  42, 256 -> $5030
- T  43, 8 -> $0544
- X
+ T  43,   8 -> $0544
+ X -> OK!
 ```
 Here the output of the server shows the ZXpand asking for file Information, and the server's response.
 ```
@@ -54,10 +54,11 @@ This continues until the last byte is processed, at which point the ZXpand signs
  X -> OK!
 ```
 
-## TROLL FIRMWARE
-This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 'mythical creatures' series.
+## TROLL FIRMWARE?
 
-## Serial connections
+This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 'mythical creatures' series. Collect them all!
+
+## SERIAL CONNECTIONS
 
 Transmit and receive are ZXpand-relative, i.e. ZXpand TX should connect to RX on the computer hosting the server.
 
