@@ -1,6 +1,6 @@
 ## SUMMARY
 
-ZXpand+ and ZXpand classic with "TROLL" firmware and a serial cable mod can LOAD directly from a serial connection.
+ZXpand+ and ZXpand classic (with "TROLL" firmware and a serial cable mod) can LOAD directly from a serial connection.
 
 ## OMG! HOW!?
 
