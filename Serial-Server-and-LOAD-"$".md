@@ -59,4 +59,4 @@ For ZXpand classic, use the following connections, which will need to be soldere
 |:-----:|:----:|
 |25|TX|
 |26|RX|
-|32 or 12|GND|
+|31|GND|
