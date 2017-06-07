@@ -27,31 +27,31 @@ Using serial port '/dev/tty.usbserial-FTALEZNL' 38400,8,N,1
 11016 bytes read.
 Server running.
 
- I  -> 11016
- T  ->   0, 256  CS: $52EF
- T  ->   1, 256  CS: $35E1
- T  ->   2, 256  CS: $27EC
- T  ->   3, 256  CS: $327C
+ I -> 11016
+ T   0, 256 -> $52EF
+ T   1, 256 -> $35E1
+ T   2, 256 -> $27EC
+ T   3, 256 -> $327C
 ...
- T  ->  40, 256  CS: $8000
- T  ->  41, 256  CS: $740C
- T  ->  42, 256  CS: $5030
- T  ->  43, 8  CS: $0544
- X  -> OK
+ T  40, 256 -> $8000
+ T  41, 256 -> $740C
+ T  42, 256 -> $5030
+ T  43, 8 -> $0544
+ X
 ```
 Here the output of the server shows the ZXpand asking for file Information, and the server's response.
 ```
- I  -> 11016
+ I -> 11016
 ```
 ZXpand then requests Transfer of a block. The block number and desired length is given, and the server responds by sending the required data and a checksum. 
 ```
- T  ->   3, 256  CS: $327C
+ T   3, 256 -> $327C
 ```
 If the checksum calculated by the ZXpand matches the one received from the server then the next block is processed, or the last block requested again.
 
 This continues until the last byte is processed, at which point the ZXpand signs off with a kiss.
 ```
- X  -> OK
+ X -> OK!
 ```
 
 ## TROLL FIRMWARE
