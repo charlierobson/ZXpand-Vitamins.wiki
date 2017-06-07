@@ -45,3 +45,18 @@ This continues until the last byte is processed, at which point the ZXpand signs
 ```
  X  -> OK
 ```
+
+## TROLL FIRMWARE
+This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 'mythical creatures' series.
+
+## Serial connections
+
+For ZXpand+ read the fine manual, the extension connector's pinout is detailed there.
+
+For ZXpand classic, use the following connections, which will need to be soldered to the solder pads of the PIC's pins:
+
+|PIC Pin|Signal|
+|:-----:|:----:|
+|25|TX|
+|26|RX|
+|32 or 12|GND|
