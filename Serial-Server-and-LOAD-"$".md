@@ -51,6 +51,8 @@ This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 
 
 ## Serial connections
 
+Transmit and receive are ZXpand-relative. ZXpand TX should connect to RX on the computer hosting the server.
+
 For ZXpand+ read the fine manual, the extension connector's pinout is detailed there.
 
 For ZXpand classic, use the following connections, which will need to be soldered to the pads of the PIC's pins:
