@@ -4,7 +4,7 @@ ZXpand+ and ZXpand classic with "TROLL" firmware and a serial cable mod can LOAD
 
 ## OMG! HOW!?
 
-With the appropriate connections made and the server running on the connected computer type:
+With the appropriate serial cable connections made and the server program running on your PC/Mac type:
 ```
 LOAD "$"
 ```
