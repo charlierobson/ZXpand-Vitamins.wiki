@@ -4,7 +4,7 @@ ZXpand+ and ZXpand classic with "TROLL" firmware and a serial cable mod can LOAD
 
 ## SERIAL SERVER
 
-A cross-platform executable suitable for running under the MONO runtime should be downloaded from the serial-server repository. It can be run directly on Windows, or using MONO on Mac or Linux boxes. The C# source is in the same folder, in case you fancy making changes or improvements.
+A cross-platform executable suitable for running under the MONO runtime should be downloaded from [the serial-server repository](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-server). It can be run directly on Windows, or using MONO on Mac or Linux boxes. The C# source is in the same folder, in case you fancy making changes or improvements. If you're downloading it I assume you know how to compile it.
 
 Invocation:
 ```
