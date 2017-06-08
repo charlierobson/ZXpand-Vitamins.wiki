@@ -60,16 +60,16 @@ This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 
 
 ## SERIAL CONNECTIONS
 
-Transmit and receive are ZXpand-relative, i.e. ZXpand TX should connect to RX on the computer hosting the server.
-
 #### ZXpand uses 5V TTL signalling levels. Be sure that whatever you connect to your device will neither damage your ZXp nor be damaged by it!
 
-For ZXpand+ read the fine manual, the extension connector's pinout is detailed there.
+Transmit and receive labels shown here are ZXpand-relative, i.e. ZXpand TX should connect to RX on the computer hosting the server.
+
+For ZXpand+ connection information read the fine manual, the extension connector's pinout is detailed there.
 
 For ZXpand classic, use the following connections, which will need to be soldered to the pads of the PIC's pins:
 
 |PIC Pin|Signal|
-|:-----:|:----:|
+|:----:|:----:|
 |25|TX|
 |26|RX|
 |31|GND| 
