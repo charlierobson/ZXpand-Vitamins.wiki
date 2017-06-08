@@ -400,6 +400,8 @@ ___
 
 As well as joystick connections the expansion connection also exposes 5 & 3.3 voltses, and 5V TTL serial lines. The joystick lines are general purpose TTL IO and can potentially be used for directly interfacing with other 5V digital signals.
 
+#### ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!
+
 |Pin|Function|
 |:-:|---|
 |1| Up |
