@@ -295,7 +295,7 @@ The reset button has different effects depending upon how it is pressed. The thr
 ___
 ## FIRMWARE UPDATES
 
-Interface firmware updates are performed via the SD card boot loader. The firmware's binary image should be copied to a freshly formatted card. This is then inserted and the interface rebooted by executing a hard reset or power cycle. The yellow LED will come on and the green will flash. When the firmware has updated then the ZX81 will be reset.
+Interface firmware updates are performed via the SD card boot loader. The firmware binary image, ZXPANDFW.BIN, should be copied to a freshly FAT/FAT16 formatted card. This is then inserted and the interface rebooted by executing a hard reset or power cycle. The yellow LED will come on and the green will flash. When the firmware has updated then the ZX81 will be reset.
 
 The firmware revision is displayed at power-on.
 
