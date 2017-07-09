@@ -208,7 +208,8 @@ Folders other than the CWD can be specified.
 ```
 LOAD "../GAMES/MAZOGS"
 ```
-a special LOAD command will, with the aid of a special server program and suitable serial cable, allow loading of a program via the serial port. This is especially useful for rapid development cycles, and the excellent ZX-IDE can be configured to automatically invoke the server upon successful compilation. [Refer to the 'LOAD "$" guide here](https://github.com/charlierobson/ZXpand-Vitamins/wiki/Serial-Server-and-LOAD-%22$%22).
+
+A special form of the LOAD command will, with the aid of a special server program and suitable serial cable, allow loading of a program via the serial port. This is especially useful for rapid development cycles, and the excellent ZX-IDE can be configured to automatically invoke the server upon successful compilation. [Refer to the 'LOAD "$" guide here](https://github.com/charlierobson/ZXpand-Vitamins/wiki/Serial-Server-and-LOAD-%22$%22).
 ___
 ### SAVE
 ```
