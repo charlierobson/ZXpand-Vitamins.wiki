@@ -277,7 +277,7 @@ The arguments are typically a combination of verb, noun and argument. Verbs and 
 | PUT | SER[IAL] | text | Puts the supplied text to the serial port. |
 | PUT | SER[IAL] | *nnnnn lll | Puts lll bytes of data from memory address nnnnn to the serial port. |
 | GET | CAT | _*nnnnn_ | Gets the next catalogue entry, either in the IO buffer or at the specified address. |
-| GET | PAR[M] | _*nnnnn_ | Gets any argument that may have been specified by a LOAD command, either in the IO buffer or at the specified address. |
+| GET | PAR[M] | _*nnnnn_ | Gets the argument that may have been specified by the last LOAD command, either in the IO buffer or at the specified address. |
 | CLO[SE] | SER[IAL] |  | Closes the serial port. |
 | CLO[SE] | FIL[E] |  | Closes the opened file. |
 
