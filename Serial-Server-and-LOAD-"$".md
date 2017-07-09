@@ -12,7 +12,7 @@ The zeddy's screen will blank and the green LED on the zxpand will flash rapidly
 
 ## RUNNING THE SERIAL SERVER
 
-A cross-platform executable suitable for running directly on Windows or under the MONO runtime on LInux/Mac should be downloaded from [the serial-server repository](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-server). The C# source is in the same folder, in case you fancy making changes or improvements or don't like to run code you haven't compiled yourself. If you're downloading it I assume you know how to compile it. Hint: MONO ;)
+A cross-platform executable suitable for running directly on Windows or under the MONO runtime on Linux/Mac should be downloaded from [the serial-server repository](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-server). The C# source is in the same folder, in case you fancy making changes or improvements or don't like to run code you haven't compiled yourself. If you're downloading it I assume you know how to compile it using MONO.
 
 Invocation:
 ```
@@ -77,3 +77,26 @@ For ZXpand classic, use the following connections, which will need to be soldere
 For those of a more visual nature here is some visual.
 
 ![classic serial connections](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxp-classic-serial.png)
+
+ZX-IDE can be configured to invoke the server upon successful assembly of your program. A new feature in version 1.7 allows the execution of a batch file when compilation completes. If a batch file named the same as your program source exists on disk then it will be executed when the compilation result window is closed. An example general-purpose batch file might look something like this:
+```
+@echo off
+rem - construct the target filename using the name of this batch file itself.
+rem - '%~n0' will yield the name of the batch file without its extension.
+rem - this script assumes that zxsvr.exe is available in the path.
+set PNAME=%~n0.p
+@zxsvr %PNAME% COM4
+```
+The script above can be used unaltered with any program, just save it with the same name as the program source you are using with the '.bat' extension, e.g.:
+
+'mygame.asm'  
+'mygame.bat'
+
+The workflow becomes:
+* compile program
+* dismiss compilation report window
+* [server runs]
+* type LOAD "$" on the zeddy
+* [loading occurs]
+
+Which is nice.
