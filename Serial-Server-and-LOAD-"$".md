@@ -88,7 +88,7 @@ rem - this script assumes that zxsvr.exe is available in the path.
 set PNAME=%~n0.p
 @zxsvr %PNAME% COM4
 ```
-The script above can be used unaltered with any program, just save it with the same name as the program source you are using with the '.bat' extension, e.g.:
+The script above can be used unaltered with any program. Just save it with the same name as the source you are using with the extension changed to '.bat', e.g.:
 
 'mygame.asm'  
 'mygame.bat'
