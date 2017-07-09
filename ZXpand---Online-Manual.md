@@ -210,6 +210,13 @@ LOAD "../GAMES/MAZOGS"
 ```
 
 A special form of the LOAD command will, with the aid of a special server program and suitable serial cable, allow loading of a program via the serial port. This is especially useful for rapid development cycles, and the excellent ZX-IDE can be configured to automatically invoke the server upon successful compilation. [Refer to the 'LOAD "$" guide here](https://github.com/charlierobson/ZXpand-Vitamins/wiki/Serial-Server-and-LOAD-%22$%22).
+
+An experimental feature exists which allows a sort-of argument to be specified when typing LOAD. The ZXpand+ firmware will split any supplied filename when it encounters a colon. The text following the colon is stored away and may be retrieved by a program at some later time.
+```
+LOAD "ZXWORD:MYNOVEL"
+```
+The program ZXWORD will be loaded as normal, and the 'argument' MYNOVEL stored. See the ZXPAND command description dealing with the noun 'PARM' for further information.
+
 ___
 ### SAVE
 ```
@@ -269,7 +276,8 @@ The arguments are typically a combination of verb, noun and argument. Verbs and 
 | OPE[N] | FIL[E] | path | Opens the specified file ready for use by streaming functions. |
 | PUT | SER[IAL] | text | Puts the supplied text to the serial port. |
 | PUT | SER[IAL] | *nnnnn lll | Puts lll bytes of data from memory address nnnnn to the serial port. |
-| GET | CAT | _*nnnnn_ | Gets the next catalogue entry, either in the IO buffer or at a specified address. |
+| GET | CAT | _*nnnnn_ | Gets the next catalogue entry, either in the IO buffer or at the specified address. |
+| GET | PAR[M] | _*nnnnn_ | Gets any argument that may have been specified by a LOAD command, either in the IO buffer or at the specified address. |
 | CLO[SE] | SER[IAL] |  | Closes the serial port. |
 | CLO[SE] | FIL[E] |  | Closes the opened file. |
 
