@@ -20,6 +20,8 @@ Some hi-resolution programs require additional modifications to the ZX81 in orde
 
 The plus is backwards compatible at a software level with the classic ZXpand. It is intended that where possible any innovations are back-ported to the classic model.
 
+__This manual aims to be correct but may contain out of date information as the firmware is under constant development. If in doubt make sure that the firmware on your device is up-to-date, listed features may only be available in the latest firmware release.__
+
 ___
 ## WHAT DO I NEED
 
@@ -261,9 +263,14 @@ The arguments are typically a combination of verb, noun and argument. Verbs and 
 | DEL[ETE] | | path | See extended note below. |
 | REN[AME] | | path1 path2 | See extended note below. |
 | OPE[N] | SER[IAL] | | Opens the serial device for IO at at 38400,8,n,1. |
+| OPE[N] | MID[I] | | Opens the serial port at midi data rate. |
+| OPE[N] | CAT | path | Opens a directory listing of the specified directory path. |
+| OPE[N] | FIL[E] | path | Opens the specified file ready for use by streaming functions. |
 | PUT | SER[IAL] | text | Puts the supplied text to the serial port. |
 | PUT | SER[IAL] | *nnnnn lll | Puts lll bytes of data from memory address nnnnn to the serial port. |
-| CLO[SE] | SER[IAL] |  | Closes off the serial port. |
+| GET | CAT | _*nnnnn_ | Gets the next catalogue entry, either in the IO buffer or at a specified address. |
+| CLO[SE] | SER[IAL] |  | Closes the serial port. |
+| CLO[SE] | FIL[E] |  | Closes the opened file. |
 
 #### Notes:  
 Unlike LOAD and SAVE, the .P extension is not assumed for DELete or RENaming. This is by design and is intended to provide a small amount of extra security.
@@ -317,12 +324,15 @@ ___
 
 The on-board AY/YM chip is addressed using the same port number pairs as the de-facto standard ZON-X interface, namely $CF & $0F or $DF & $1F. Unlike ZON-X, however, these port addresses are fully decoded. 
 
-$CF/$DF are the register number latches,  
-$0F/$1F are the data latches
+$CF/$DF are the register number latches.  
+$0F/$1F are the data latches.
+
+Reading of the chip's registers and IO port is via port $CF or $DF.
 
 Turbo-AY is possible with the addition of an inexpensive circuit board and additional AY/YM chip.
 
 Information relating to the programming of this chip is beyond the scope of this document. Many online resources are available however, not least [the ZON-X manual](https://k1.spdns.de/Vintage/Sinclair/82/Peripherals/Bi-Pak%20ZON%20X%20Sound%20Module/ZON%20X%20Manual/) which contains much relevant information.
+
 
 ___
 ## ROM FUNCTION ENTRY VECTORS
@@ -331,9 +341,9 @@ In order to maintain compatibility across version revisions a number of fixed ad
 
 These API functions represent a small subset of ZXpand functionality, and were designed to provide a clean way to manage some of the auxiliary matters of interfacing, such as waiting for commands to finish or transferring buffers of data. The actual mechanics of executing commands is left to the programmer as there would have been too many API calls if every feature were to be wrapped. The essential mechanisms of command execution will not change as they are dictated by hardware, and therefore are safe to code directly. Where breaking changes might occur care will be taken to maintain backward compatibility.
 
-ZXpand often uses the high-bit terminated (HBT) string format where the string's end is marked by a byte having its top bit set. This was adopted because the BASIC integration made it a convenient choice. Some strings however may be better represented by storing a length along with the data. This is most likely the case when it comes to transferring serial data where a string may be arbitrary bytes rather than alphanumeric characters. These length-prefixed buffers (LPB) are used in the streaming APIs.
+ZXpand often uses the high-bit terminated (HBT) string format where the string's end is marked by a byte having its top bit set. This was adopted because the BASIC integration made it a convenient choice. Some strings however may be better represented by storing a length along with the data. This is most likely the case when it comes to transferring serial data where a string may be arbitrary bytes rather than alphanumeric characters. These length-prefixed buffers (LPB) may be used in the streaming APIs.
 
-In general ZXpand functions return a success error code of $40. ANDing the result with $3F will yield the same code as the BASIC error codes, or 0 as OK.
+In general ZXpand functions return a success error code of $40. ANDing the result with $3F will yield the same code as the BASIC error codes, or 0 which indicates success.
 
 * API_ZXPANDCMD  
    8178, $1ff2  
