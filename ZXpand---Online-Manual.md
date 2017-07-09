@@ -208,7 +208,7 @@ Folders other than the CWD can be specified.
 ```
 LOAD "../GAMES/MAZOGS"
 ```
-
+a special LOAD command will, with the aid of a special server program and suitable serial cable, allow loading of a program via the serial port. This is especially useful for rapid development cycles, and the excellent ZX-IDE can be configured to automatically invoke the server upon successful compilation. See the guide.
 ___
 ### SAVE
 ```
@@ -300,9 +300,9 @@ The reset button has different effects depending upon how it is pressed. The thr
 * SOFT RESET
    A short tap will reset the ZX81 only. The green LED will flash.
 * HARD RESET
-   A longer press, approximately 1.5 seconds, will reset the ZX81 and the interface controller. The green and red LEDs will flash. 
+   A longer press, approximately 1.5 seconds, will reset the ZX81 and the interface controller. The green and yellow LEDs will flash. 
 * FACTORY RESET
-   A 5+ second press of the button will restore the content of the EEPROM to its factory default. The red LED will blink.
+   A 5+ second press of the button will restore the content of the EEPROM to its factory default. The yellow LED will blink.
 
 ___
 ## FIRMWARE UPDATES
