@@ -5,7 +5,7 @@ The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and 
 * 32K of static RAM with software configurable mapping.
 * SD/MMC card storage with transparent LOAD/SAVE integration.
 * New support commands in an overlay ROM for instant availability.
-* Support for common software based high resolution systems.
+* Support for common software based high resolution (HRG) systems.
 * A reset button to save wear on the power jack connection.
 * AY/YM sound chip.
 * Joystick and serial I/O via extension connector.
@@ -16,7 +16,7 @@ ___
 
 The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers.  However, it is quite common to come across ZX81s which have been modified in some way and so it cannot be guaranteed that the ZXpand will work in all circumstances. It is usually possible to find a solution though.
 
-Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented due to the way the ZX81 video generation works.
+Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented in external hardware due to the way the ZX81 video generation works.
 
 The plus is backwards compatible at a software level with the classic ZXpand. It is intended that where possible any innovations are back-ported to the classic model.
 
@@ -34,7 +34,7 @@ Once formatted, you can save some ZX81 programs to it. These are widely availabl
 
 Because of program space restrictions in the firmware long filenames are not supported. Filenames should use a maximum of 8 characters, followed by the extension, A.K.A DOS short name standard.
 
-You may want to organise your files on the card by creating directories, again using a maximum of 8 characters maximum in the name, and putting a few files in each. The ZX81 was never designed to make use of a file system and this should make finding the file you want much easier.
+You may want to organise your files on the card by creating directories, again using a maximum of 8 characters maximum in the name, and putting a few files in each. This should make finding the file you want much easier.
 
 Connect the ZXpand to your computer, insert the SD card and switch on.
 
@@ -174,6 +174,11 @@ To create a folder in the CWD you would issue the command:
 CAT “+dirname”
 ```
 
+Many filing systems automatically add folders for internal housekeeping and these may have combinations of naming and flags which produces seemingly corrupt output. It is safe to ignore these, e.g:
+```
+/TRASH-?1
+```
+
 ___
 ### LOAD
 ```
@@ -206,14 +211,14 @@ ___
 ### SAVE
 ```
 SAVE "filename"
-SAVE "filename;ssss,llll"
+SAVE "filename;sssss,llll"
 SAVE "+filename"
 SAVE ">filename"
 ```
 
  SAVE writes data to the specified file on the card. As with the LOAD command, the basic SAVE invocation will do as you expect. You will not be able to SAVE to cassette tape, unless you have explicitly disabled the overlay ROM with a CONFIG “X” command or used the LOAD "filename;X" form to load your program.
 
-An alternate form of the command is used to save a specific memory location to the card, with a start address specified by ssss, and a length of llll bytes.
+An alternate form of the command is used to save a specific memory location to the card, with a start address specified by ssss, and a length of llll bytes. All numbers are specified in decimal.
 ```
 SAVE "filename;0,8192" 
 ```
@@ -415,7 +420,7 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 |9| TX |
 |10| 3V3 |
 
-Here is a graphic representation:
+Here is a graphic representation, looking into the connector of the ZXpand:
 ![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
 
 ___
@@ -425,7 +430,7 @@ The interface can report the following errors. They are shown in inverse video t
 
 |Code|Meaning|Explanation|
 |:--:|:--:|--|
-|1| Disk error | The card file system is unreadable. This is fatal. |
+|1| Fatal disk error | The card is unreadable due to a hardware problem or unformatted card.|
 |2| Internal error | The card file system structures are inconsistent. Reset should fix this. |
 |3| Not ready | The card is not responding or no card is present. |
 |4| Not found | No such file exists. |
