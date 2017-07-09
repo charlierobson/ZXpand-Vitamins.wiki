@@ -415,6 +415,9 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 |9| TX |
 |10| 3V3 |
 
+Here is a graphic representation:
+![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
+
 ___
 ## BASIC ERROR CODES
 
