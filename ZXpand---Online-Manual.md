@@ -187,6 +187,8 @@ ___
 LOAD "filename"
 LOAD "filename;X"
 LOAD "filename;address"
+LOAD "filename:argument"
+LOAD "$"
 LOAD ""
 ```
 
