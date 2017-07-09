@@ -441,8 +441,7 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 |9| TX |
 |10| 3V3 |
 
-Here is a graphic representation, looking into the connector of the ZXpand, and the numbering of a cable terminated with a 10 way IDC connector:  
-
+Here is a graphic representation of the connector pinout and the numbering of a cable terminated with a 10 way IDC connector:
 ![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
 
 ___
