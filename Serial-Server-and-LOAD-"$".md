@@ -56,7 +56,7 @@ This continues until the last byte is processed, at which point the ZXpand signs
 
 ## TROLL FIRMWARE?
 
-This is V2.7 of the classic ZXPand firmware, and the second in the newly minted 'mythical creatures' series. Collect them all!
+This is V2.5 of the classic ZXPand firmware, and the second in the newly minted 'mythical creatures' series. Collect them all!
 
 ## SERIAL CONNECTIONS
 
