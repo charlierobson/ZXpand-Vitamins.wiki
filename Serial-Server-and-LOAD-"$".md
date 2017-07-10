@@ -85,8 +85,10 @@ ZX-IDE can be configured to invoke the server upon successful assembly of your p
 rem - construct the target filename using the name of this batch file itself.
 rem - '%~n0' will yield the name of the batch file without its extension.
 rem - this script assumes that zxsvr.exe is available in the path.
+rem - change the com port to the one used by your computer
+set PORT=COM999
 set PNAME=%~n0.p
-@zxsvr %PNAME% COM4
+@zxsvr %PNAME% %PORT%
 ```
 The script above can be used unaltered with any program. Just save it with the same name as the source you are using with the extension changed to '.bat', e.g.:
 
