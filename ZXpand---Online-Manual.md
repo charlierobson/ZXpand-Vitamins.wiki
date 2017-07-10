@@ -217,7 +217,12 @@ An experimental feature exists which allows a sort-of argument to be specified w
 ```
 LOAD "ZXWORD:MYNOVEL"
 ```
-The program ZXWORD will be loaded as normal, and the 'argument' MYNOVEL stored. See the ZXPAND command description dealing with the noun 'PARM' for further information.
+The program ZXWORD (for example) will be loaded as normal, and the 'argument' MYNOVEL stored. See the ZXPAND command description dealing with the noun 'PARM' for further information.
+
+To prevent a program from auto-running append the keyword STOP (shift-A) to the end of the filename. E.g:
+```
+LOAD "MAZOGS STOP "
+```
 
 ___
 ### SAVE
