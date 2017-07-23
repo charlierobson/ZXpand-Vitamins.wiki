@@ -74,7 +74,7 @@ For ZXpand classic, use the following connections, which will need to be soldere
 |26|RX|
 |31|GND| 
 
-For those of a more visual nature here is some visual.
+For those of a more visual nature here is some visual. Pictured is an issue 3 board but the connections are the same for issue 1.
 
 ![classic serial connections](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxp-classic-serial.png)
 
