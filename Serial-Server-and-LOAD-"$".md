@@ -79,7 +79,7 @@ For those of a more visual nature here is some visual. Pictured is an issue 3 bo
 ![classic serial connections](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxp-classic-serial.png)
 
 ## ZX-IDE AND LOAD "$"
-ZX-IDE can be configured to invoke the server upon successful assembly of your program. A new feature in version 1.7 allows the execution of a batch file when compilation completes. If a batch file named the same as your program source exists on disk then it will be executed when the compilation result window is closed. An example general-purpose batch file might look something like this:
+ZX-IDE can be configured to invoke the server upon successful assembly of your program. A new feature in version 1.7 allows the execution of a batch file when compilation completes. If a batch file named the same as your program source exists on disk then it will be executed when the compilation result window is closed. An example general-purpose winDOS batch file might look something like this:
 ```
 @echo off
 rem - construct the target filename using the name of this batch file itself.
