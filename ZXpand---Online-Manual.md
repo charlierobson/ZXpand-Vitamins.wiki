@@ -277,7 +277,7 @@ The arguments are typically a combination of verb, noun and argument. Verbs and 
 |----|----|----|----|
 | DEL[ETE] | | path | See extended note below. |
 | REN[AME] | | path1 path2 | See extended note below. |
-| OPE[N] | SER[IAL] | | Opens the serial device for IO at at 38400,8,n,1. |
+| OPE[N] | SER[IAL] | 2400 < baud rate < 38400 | Opens the serial device at baud,8,n,1. |
 | OPE[N] | MID[I] | | Opens the serial port at midi data rate. |
 | OPE[N] | CAT | path | Opens a directory listing of the specified directory path. |
 | OPE[N] | FIL[E] | path | Opens the specified file ready for use by streaming functions. |
