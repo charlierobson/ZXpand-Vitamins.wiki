@@ -30,22 +30,22 @@ The ZXpand comes ready to switch on and go. However, you will need a standard SD
 ___
 ## GETTING STARTED
 
-Format an SD card - you can use any of the standard FAT format types: 12, 16 and 32 are supported. For Mac users, download the [SD Association formatter](https://www.sdcard.org/downloads/formatter_4/).
+Format an SD card - you can use any of the standard FAT format types: 12, 16 and 32 are supported. Windows based PCs can generally format cards directly. Mac users should download the [SD Association formatter](https://www.sdcard.org/downloads/formatter_4/).
 
-Once formatted, you can save some ZX81 programs to it. These are widely available around the internet. They typically have the extension ‘.P’.  If you come across files with the .81 extension, these should be renamed – the formats are identical.
+Once formatted, you can save some ZX81 programs to your card. These are widely available around the internet. They typically have the extension ‘.P’.  If you come across files with the .81 extension, these should be renamed to have a 'P' extension – the formats are identical.
 
-Because of program space restrictions in the firmware long filenames are not supported. Filenames should use a maximum of 8 characters, followed by the extension, A.K.A DOS short name standard.
+Long filenames are not supported. Filenames should use a maximum of 8 characters followed by the extension, the DOS short name standard.
 
 You may want to organise your files on the card by creating directories, again using a maximum of 8 characters maximum in the name, and putting a few files in each. This should make finding the file you want much easier.
 
 Connect the ZXpand to your computer, insert the SD card and switch on.
 
-Enter the command:  
+To load (for example) the program called 'MAZOGS.P' enter the command:  
 ```
 LOAD “MAZOGS”
 ```
 
-This will load (for example) the file MAZOGS.P. It is not normally necessary to add the .P extension, it is assumed.
+It is not normally necessary to add the .P extension, it is generally assumed.
 
 Once you have explored the joy of the 3D Monster Maze or the fields of the Fungaloids then kindly proceed to the command reference to see what else there is to play with!
 
