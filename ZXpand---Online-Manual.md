@@ -16,7 +16,7 @@ ___
 
 The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers.  However, it is quite common to come across ZX81s which have been modified in some way and so it cannot be guaranteed that the ZXpand will work in all circumstances. It is usually possible to find a solution though.
 
-Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes cannot be easily implemented in external hardware due to the way the ZX81 video generation works.
+Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes need additional hardware due to the way the ZX81 video generation works.
 
 The plus is backwards compatible at a software level with the classic ZXpand. It is intended that where possible any innovations are back-ported to the classic model.
 
