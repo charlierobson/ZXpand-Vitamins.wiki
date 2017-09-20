@@ -37,6 +37,8 @@ All being well the system will behave as expected.
 
 All being well the system should behave as normal. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
 
+When satisfied, remove the .xsv file from the SD card otherwise you will be waiting again after the next boot. This is harmless but irritating.
+
 ### Restoring ZX81 mode
 
 * Put the ZX81/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
@@ -46,6 +48,8 @@ All being well the system should behave as normal. Except now pressing Z will yi
 * Wait 2-4 minutes - some occasional green LED blinks will be seen
 
 All being well the ZXpand+ sign-on banner will be seen on-screen as expected.
+
+Remove the .xsv file from the card.
 
 ### The future?
 
