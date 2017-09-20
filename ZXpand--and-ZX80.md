@@ -1,0 +1,47 @@
+### Overview
+
+ZXpand+ retains a level of compatibility with ZX80 computers but some modest level of effort is required to enable it.
+
+* As with ZXpand classic, one issue is that the video out socket is obstructed. If you don't need to use the socket, e.g. if you have a composite video mod with flying lead fitted, then there is no problem. Otherwise some mechanical method of offsetting the board is needed such as an extender cable / PCB.
+
+* The ZX80 lacks a ROM select line on its edge connector and this means that the internal ROM needs to be swapped for a suitable replacement which has the ZXpand drivers added. No modern direct replacement chip exists but there are solutions in the form of adapters. Fortunately pretty much every ZX80 I've ever met seems to have the ROM socketed.
+
+* Due to the way ZX80 is constructed the memory map is full of shadows and these are not easily removed. This not only limits the expansion possibilities of memory but unfortunately also clashes with the decoding logic of ZXpand series interfaces. In the classic model a jumper exists to put the decoding logic into a ZX80 compatible mode, but no such jumper exists on ZXpand+ due to device pin count limits. It does have in-place programmable support logic though, so ZX80 support is possible though not necessarily switchable at this time.
+
+### Buying hardware
+
+* A kit containing pre-programmed EEPROM and extension cable is available
+  * [Search SellMyRetro](https://www.sellmyretro.com/search/naturalSearch?keyword=zxpand+zx80).
+* An expansion connector extender
+  * [Search SellMyRetro](https://www.sellmyretro.com/search/naturalSearch?keyword=extender)
+* An (E)EPROM adapter
+  * [Google search for suitable adapter](https://goo.gl/YpuKBh)
+
+### Setting up
+
+#### One-time setup
+* Swap ZX80 ROM for ZXpand-enhanced version
+* Test
+* Download the original and ZX80 CPLD programming files
+
+All being well the system will behave as normal. 
+
+#### Every time the ZXpand+ is moved to the ZX80 from the ZX81
+
+* Put the ZX80/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
+* Attach ZXpand to ZX80 using a suitable method and power the system
+* ZX80 is held in reset during programming so no screen activity is expected.
+* Yellow LED should come on and remain on
+* Wait 2-4 minutes - some occasional green LED blinks will be seen
+
+All being well the system should behave as normal. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
+
+### Restoring ZX81 mode
+
+* Put the ZX81/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
+* Attach ZXpand to ZX81 and power on
+* ZX81 is held in reset during programming so no screen activity is expected.
+* Yellow LED should come on and remain on
+* Wait 2-4 minutes - some occasional green LED blinks will be seen
+
+All being well the ZXpand+ sign-on banner will be seen on=screen.
