@@ -20,11 +20,12 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 ### Setting up
 
 #### One-time setup
+
+* Download the original and ZX80 CPLD programming files
 * Swap ZX80 ROM for ZXpand-enhanced version
 * Test
-* Download the original and ZX80 CPLD programming files
 
-All being well the system will behave as normal. 
+All being well the system will behave as expected. 
 
 #### Every time the ZXpand+ is moved to the ZX80 from the ZX81
 
@@ -44,4 +45,4 @@ All being well the system should behave as normal. Except now pressing Z will yi
 * Yellow LED should come on and remain on
 * Wait 2-4 minutes - some occasional green LED blinks will be seen
 
-All being well the ZXpand+ sign-on banner will be seen on=screen.
+All being well the ZXpand+ sign-on banner will be seen on-screen as expected.
