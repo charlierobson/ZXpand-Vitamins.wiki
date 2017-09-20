@@ -4,7 +4,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 
 * As with ZXpand classic, one issue is that the video out socket is obstructed. If you don't need to use the socket, e.g. if you have a composite video mod with flying lead fitted, then there is no problem. Otherwise some mechanical method of offsetting the board is needed such as an extender cable / PCB.
 
-* The ZX80 lacks a ROM select line on its edge connector and this means that the internal ROM needs to be swapped for a suitable replacement which has the ZXpand drivers added. No modern direct replacement chip exists but there are solutions in the form of adapters. Fortunately pretty much every ZX80 I've ever met seems to have the ROM socketed.
+* The ZX80 lacks a ROM select line on its edge connector and this means that the internal ROM needs to be swapped for a suitable replacement which has the ZXpand drivers added. No modern direct replacement chip exists but there are solutions in the form of adapters to make or buy. Fortunately pretty much every ZX80 I've ever met seems to have the ROM socketed.
 
 * Due to the way ZX80 is constructed the memory map is full of shadows and these are not easily removed. This not only limits the expansion possibilities of memory but unfortunately also clashes with the decoding logic of ZXpand series interfaces. In the classic model a jumper exists to put the decoding logic into a ZX80 compatible mode, but no such jumper exists on ZXpand+ due to device pin count limits. It does have in-place programmable support logic though, so ZX80 support is possible though not necessarily switchable at this time.
 
