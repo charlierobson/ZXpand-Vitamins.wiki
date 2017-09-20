@@ -46,3 +46,7 @@ All being well the system should behave as normal. Except now pressing Z will yi
 * Wait 2-4 minutes - some occasional green LED blinks will be seen
 
 All being well the ZXpand+ sign-on banner will be seen on-screen as expected.
+
+### The future?
+
+It may be possible to add a switch to the ZXpand+ in order to swap between 80/81 operating modes. This could be of use to people regularly switching between the two systems. It would preclude the use of the 'TurboSound' enhancer board, but this may not be of much concern to some.
