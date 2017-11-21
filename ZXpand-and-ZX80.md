@@ -21,7 +21,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 
 #### One-time setup
 
-* [Download the ZX81 and ZX80 CPLD programming files](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/cpld-images)
+* [Download the ZX81 and ZX80 CPLD programming files](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/cpld-images) and stash them somewhere safe
 * Swap ZX80 ROM for ZXpand-enhanced version
 * Test
 
@@ -30,12 +30,12 @@ All being well the system will behave as expected.
 #### Every time the ZXpand+ is moved to the ZX80 from the ZX81
 
 * Put the ZX80/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
-* Attach ZXpand to ZX80 using a suitable method and power the system
+* Attach ZXpand+ to ZX80 using a suitable method and power the system
 * ZX80 is held in reset during programming so no screen activity is expected.
 * Yellow LED should come on and remain on
 * Wait 2-4 minutes - some occasional green LED blinks will be seen
 
-All being well the system should behave as normal. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
+All being well the system should behave as normal after flashing. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
 
 When satisfied, remove the .xsv file from the SD card otherwise you will be waiting again after the next boot. This is harmless but irritating.
 
@@ -47,9 +47,13 @@ When satisfied, remove the .xsv file from the SD card otherwise you will be wait
 * Yellow LED should come on and remain on
 * Wait 2-4 minutes - some occasional green LED blinks will be seen
 
-All being well the ZXpand+ sign-on banner will be seen on-screen as expected.
+All being well the ZXpand+ sign-on banner will be seen on-screen as expected when the process completes.
 
 Remove the .xsv file from the card.
+
+### Oh no! I accidentally interrupted the flashing process! Is it broken now?
+
+No. Worry not :D Just start again. The interface most likely won't work, but the boot-loader is very resilient and should correct most problems at next power-on.
 
 ### The future?
 
