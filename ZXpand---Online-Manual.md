@@ -433,18 +433,13 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 
 #### ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!
 
-|Pin|Function|
-|:-:|---|
-|1| Up |
-|2| Fire |
-|3| Down |
-|4| 5V0 |
-|5| Left |
-|6| GND |
-|7| Right |
-|8| RX |
-|9| TX |
-|10| 3V3 |
+|Pin|Function|Pin|Function|
+|:-:|---|:-:|---
+|1| Up |2| Fire |
+|3| Down |4| 5V0 |
+|5| Left |6| GND |
+|7| Right |8| RX |
+|9| TX |10| 3V3 |
 
 Here is a graphic representation of the connector pinout and the numbering of a cable terminated with a 10 way IDC connector:
 ![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
