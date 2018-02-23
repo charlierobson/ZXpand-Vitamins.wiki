@@ -25,7 +25,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 * Swap ZX80 ROM for ZXpand-enhanced version
 * Test
 
-All being well the system will behave as expected. 
+All being well the system will behave as normally expected. 
 
 #### Every time the ZXpand+ is moved to the ZX80 from the ZX81
 
@@ -53,8 +53,8 @@ Remove the .xsv file from the card.
 
 ### Oh no! I accidentally interrupted the flashing process! Is it broken now?
 
-No. Worry not :D Just start again. The interface most likely won't work, but the boot-loader is very resilient and should correct most problems at next power-on.
+No. Worry not :D Just start again. The interface most likely won't work temporarily, but the boot-loader is very resilient and should correct most problems at next power-on.
 
 ### The future?
 
-It may be possible to add a switch to the ZXpand+ in order to swap between 80/81 operating modes. This could be of use to people regularly switching between the two systems. It would preclude the use of the 'TurboSound' enhancer board, but this may not be of much concern to some.
+It may be possible to add a switch to the ZXpand+ in order to swap between 80/81 operating modes. This could be of use to people regularly switching between the two systems. It would probably preclude the use of the 'TurboSound' enhancer board, but this may not be of much concern to some.
