@@ -385,6 +385,7 @@ In general ZXpand functions return a success error code of $40. ANDing the resul
 
    Multiple operations may be combined into one call. Each bit in the operation code designates a possible action.
    Operations are open, read, wait and store. These are represented by bits 0..3 inclusive, respectively.
+   Open must be performed separately while read, wait, store may be used in any combination.
 
 * API_RESPONSE  
    8182, $1ff6  
