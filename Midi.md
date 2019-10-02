@@ -12,7 +12,7 @@ Run MIDIPLAY.P
 
 ### The devilish detail
 #### Step 1.
-The [super serial breakout board](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-breakout) is a small simple PCB, single sided and easily made at home, which presents an [FTDI TTL cable](https://goo.gl/Axz9Tp) style serial header, joystick connector, [ESP8266 type 1](http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01) header and voltage conditioning, and 5 pin DIN MIDI OUT socket.
+The [super serial breakout board](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/serial-breakout) is a small simple PCB, single sided and easily made at home, which presents an [FTDI TTL cable](https://goo.gl/Axz9Tp) style serial header, joystick connector, [ESP8266 type 1](http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01) header with voltage conditioning, and 5 pin DIN MIDI OUT socket.
 
 I have no plans to manufacture these, unless demand is high enough.
 
