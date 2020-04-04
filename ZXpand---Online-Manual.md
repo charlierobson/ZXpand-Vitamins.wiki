@@ -477,6 +477,7 @@ This is most likely a power issue. The supply being used is not able to deliver 
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-adapters.jpg">  
 
 The details here are:
+* 7.5V is selectable or the unit's fixed output.
 * 1000mA+ though less might be OK.
 * 3.5mm TRS (tape/jack plug) connector - They used to be common but now are not.
 * Straight adapters - Most are right-angled now. They might work but I can't say.
