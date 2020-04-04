@@ -471,19 +471,19 @@ The interface can report the following errors. They are shown in inverse video t
 ___
 ## TROUBLESHOOTING
 
-* ZXpand keeps resetting
+### ZXpand keeps resetting  
 This is most likely a power issue. The supply being used is not able to deliver enough current or the internal regulator has degraded over the years. The original sinclair power supplies produce 9-12v at ~700mA. I recommend a new power supply that is able to produce 7.5V at 750mA+. This will ensure there is enough current and keep the zeddy cooler while working. Something like this:
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-mainunit.jpg">
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-adapters.jpg">
 
-* I see error 9 when I boot
+### I see error 9 when I boot  
 ZXpand is set to auto-boot but there is no 'menu.p' file in the root directory of the sd card.
 
-* The red light stays on and the zeddy's screen is black
+### The red light stays on and the zeddy's screen is black  
 The firmware is corrupted and you need to re-flash it. Follow the update instructions.
 
-* The zeddy screen is black at boot and no lights flash
+### The zeddy screen is black at boot and no lights flash  
 You should re-flash the CPLD bitfile, Follow the update instructions.
 
-* The zeddy crashes/resets randomly
+### The zeddy crashes/resets randomly or some combination of the above errors
 Clean the zeddy's edge connector. Use a 'magic eraser' type sponge, pencil rubber or fiberglass pencil. Avoid sandpaper. It can just about be done with the motherboard in place but you may have to open the case. **Be careful though!** The keyboard ribbon will probably break. I don't recommend people open their zeddys any more.
