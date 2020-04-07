@@ -493,3 +493,8 @@ You should re-flash the CPLD bitfile, Follow the update instructions.
 
 ### The zeddy crashes/resets randomly or some combination of the above errors
 Clean the zeddy's edge connector. Use a 'magic eraser' type sponge, pencil rubber or fiberglass pencil. Avoid sandpaper. It can just about be done with the motherboard in place but you may have to open the case. **Be careful though!** The keyboard ribbon will probably break. I don't recommend people open their zeddys any more.
+
+### My program won't run or looks weird
+* Some programs access the ROM directly. The changes for the ZXpand driver might mean code has moved or been deleted. Use the LOAD "PROGRAM;X" form to automatically temporarily disable the ZXpand overlay ROM to allow a program to run. The overlay will be re-enabled by a reset.
+* Some hires programs access the character set in ROM. They will show up with corrupted text. You need to disable the overlay as above.
+* 1K programs may have difficulty running on an expanded memory machine. Use CONFIG "R=17408" to set RAMTOP to the same value that a 1K machine would have.
