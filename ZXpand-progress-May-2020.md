@@ -1,7 +1,7 @@
 # May 28. Current state: Pre-orders are open.
 
 ## Component shopping list 
-| Component Name  | Date Ordered | Received? |
+| Component Name  | Date Ordered | Date Received |
 | ------------- | ------------- | ------------- |
 | PCB |   |   |
 | Edge connectors |   |   |
@@ -15,4 +15,6 @@
 | IDC 9 pin d-sub |   |   |
 | LEDs |   |   |
 | DIL sockets |   |   |
+| SD card sockets |   |   |
+| Audio sockets |   |   |
 | Passives (caps, resistors, diodes) |   |   |
