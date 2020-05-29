@@ -6,11 +6,11 @@
 | Component Name  | Date Ordered | Date Received |
 | ------------- | ------------- | ------------- |
 | PCB | 29/5  |   |
-| Edge connectors |   |   |
+| Edge connectors | 29/5  |   |
 | Regulator 3v3 | 29/5  |   |
 | CPLDs | 29/5  |   |
 | PIC chips |   |   |
-| EEPROM chips |   |   |
+| EEPROM chips | 29/5  |   |
 | RAM chips | 29/5  |   |
 | 2x5 header & plug | 29/5  |   |
 | Ribbon cable | 29/5  |   |
