@@ -5,7 +5,7 @@
 ## Component shopping list 
 | Component Name  | Date Ordered | Date Received |
 | ------------- | ------------- | ------------- |
-| PCB |   |   |
+| PCB | 29/5  |   |
 | Edge connectors |   |   |
 | Regulator 3v3 | 29/5  |   |
 | CPLDs | 29/5  |   |
