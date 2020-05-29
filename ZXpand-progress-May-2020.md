@@ -1,4 +1,5 @@
 # May 28. Current state: Pre-orders are open.
+# May 29. Component acquisition begins.
 
 ## Component shopping list 
 | Component Name  | Date Ordered | Date Received |
