@@ -13,7 +13,7 @@
 | EEPROM chips |   |   |
 | RAM chips | 29/5  |   |
 | 2x5 header & plug | 29/5  |   |
-| Ribbon cable |   |   |
+| Ribbon cable | 29/5  |   |
 | IDC 9 pin d-sub |   |   |
 | LEDs | 29/5  |   |
 | DIL sockets | 29/5  |   |
