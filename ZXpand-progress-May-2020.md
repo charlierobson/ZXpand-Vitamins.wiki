@@ -12,6 +12,7 @@
 | PCB | 29/5  |   |  |
 | Edge connectors | 29/5  |   |  |
 | Regulator 3v3 | 29/5  |   |  |
+| Regulator 5v | 29/5  |   |  |
 | CPLDs | 29/5  |   |  |
 | PIC chips | 29/5  |   |  |
 | EEPROM chips | 29/5  |   |  |
