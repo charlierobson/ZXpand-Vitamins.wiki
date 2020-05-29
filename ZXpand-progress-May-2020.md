@@ -11,6 +11,7 @@
 | CPLDs | 29/5  |   |
 | PIC chips |   |   |
 | EEPROM chips | 29/5  |   |
+| YM chips |  |   |
 | RAM chips | 29/5  |   |
 | 2x5 header & plug | 29/5  |   |
 | Ribbon cable | 29/5  |   |
