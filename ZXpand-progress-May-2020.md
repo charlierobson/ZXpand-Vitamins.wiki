@@ -1,20 +1,27 @@
-# May 28. Current state: Pre-orders are open.
+# Current state:
+## May 28. 
+* Pre-orders are open.
+## May 29. 
+* Component acquisition begins.
+* Component acquisition complete.
+* Start preparing shipping spreadsheet.
 
 ## Component shopping list 
-| Component Name  | Date Ordered | Date Received |
-| ------------- | ------------- | ------------- |
-| PCB |   |   |
-| Edge connectors |   |   |
-| Regulator 3v3 |   |   |
-| CPLDs |   |   |
-| PIC chips |   |   |
-| EEPROM chips |   |   |
-| RAM chips |   |   |
-| 2x5 header & plug |   |   |
-| Ribbon cable |   |   |
-| IDC 9 pin d-sub |   |   |
-| LEDs |   |   |
-| DIL sockets |   |   |
-| SD card sockets |   |   |
-| Audio sockets |   |   |
-| Passives (caps, resistors, diodes) |   |   |
+| Component Name  | Date Ordered | Date Received | Notes |
+| ------------- | ------------- | ------------- | ------------- | 
+| PCB | 29/5  |   |  |
+| Edge connectors | 29/5  |   |  |
+| Regulator 3v3 | 29/5  |   |  |
+| CPLDs | 29/5  |   |  |
+| PIC chips | 29/5  |   |  |
+| EEPROM chips | 29/5  |   |  |
+| YM chips | 29/5 |   |  |
+| RAM chips | 29/5  |   |  |
+| 2x5 header & plug | 29/5  |   |  |
+| Ribbon cable | 29/5  |   |  |
+| IDC 9 pin d-sub | 29/5  |   |  |
+| LEDs | 29/5  |   |  |
+| DIL sockets | 29/5  |   |  |
+| SD card sockets | 29/5  |   |  |
+| Audio sockets | 29/5  |   |  |
+| Passives (caps, resistors, diodes) |29/5   |   |  |
