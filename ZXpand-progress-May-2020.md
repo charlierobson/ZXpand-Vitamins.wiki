@@ -1,6 +1,10 @@
 # Current state:
-## May 28. Pre-orders are open.
-## May 29. Component acquisition begins. Start preparing shipping spreadsheet.
+## May 28. 
+* Pre-orders are open.
+## May 29. 
+* Component acquisition begins.
+* Component acquisition complete.
+* Start preparing shipping spreadsheet.
 
 ## Component shopping list 
 | Component Name  | Date Ordered | Date Received | Notes |
