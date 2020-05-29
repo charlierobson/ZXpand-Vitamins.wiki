@@ -11,7 +11,7 @@
 | CPLDs | 29/5  |   |  |
 | PIC chips | 29/5  |   |  |
 | EEPROM chips | 29/5  |   |  |
-| YM chips |  |   | testing sample to check quality b4 ordering large number |
+| YM chips | 29/5 |   |  |
 | RAM chips | 29/5  |   |  |
 | 2x5 header & plug | 29/5  |   |  |
 | Ribbon cable | 29/5  |   |  |
