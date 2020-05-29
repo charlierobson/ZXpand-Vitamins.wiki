@@ -5,16 +5,16 @@
 | ------------- | ------------- | ------------- |
 | PCB |   |   |
 | Edge connectors |   |   |
-| Regulator 3v3 |   |   |
-| CPLDs |   |   |
+| Regulator 3v3 | 29/5  |   |
+| CPLDs | 29/5  |   |
 | PIC chips |   |   |
 | EEPROM chips |   |   |
-| RAM chips |   |   |
-| 2x5 header & plug |   |   |
+| RAM chips | 29/5  |   |
+| 2x5 header & plug | 29/5  |   |
 | Ribbon cable |   |   |
 | IDC 9 pin d-sub |   |   |
-| LEDs |   |   |
-| DIL sockets |   |   |
-| SD card sockets |   |   |
-| Audio sockets |   |   |
-| Passives (caps, resistors, diodes) |   |   |
+| LEDs | 29/5  |   |
+| DIL sockets | 29/5  |   |
+| SD card sockets | 29/5  |   |
+| Audio sockets | 29/5  |   |
+| Passives (caps, resistors, diodes) |29/5   |   |
