@@ -9,7 +9,7 @@
 | Edge connectors | 29/5  |   |
 | Regulator 3v3 | 29/5  |   |
 | CPLDs | 29/5  |   |
-| PIC chips |   |   |
+| PIC chips | 29/5  |   |
 | EEPROM chips | 29/5  |   |
 | YM chips |  |   |
 | RAM chips | 29/5  |   |
