@@ -2,9 +2,11 @@
 ## May 28. 
 * Pre-orders are open.
 ## May 29. 
-* Component acquisition begins.
+* Component acquisition begins. See [table below]().
 * Component acquisition complete.
 * Start preparing shipping spreadsheet.
+## May 30. 
+Packing materials and shipping cartons ordered.
 
 ## Component shopping list 
 | Component Name  | Date Ordered | Date Received | Notes |
