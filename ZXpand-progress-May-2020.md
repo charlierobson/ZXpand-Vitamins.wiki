@@ -12,6 +12,5 @@ This page will be kept up to date with progress on the construction of the lates
 ### May 29. 
 * Component acquisition begins. See [shopping list](ZXpand-progress-May-2020---shopping-list).
 * Component acquisition complete. Wow. That was some shopping trip.
-* nearly all boards sold :O
 ### May 28. 
 * Pre-orders are open.
