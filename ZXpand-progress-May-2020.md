@@ -5,7 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### June 4th. 
 * Order rate has slowed so I can start filling out shipping spreadsheet.
-* A huge parcel of parts has arrived!
+* A huge parcel of parts has arrived! Shopping list updated!
 ### June 3rd. 
 * Shipping materials arrived.
 ### May 30. 
