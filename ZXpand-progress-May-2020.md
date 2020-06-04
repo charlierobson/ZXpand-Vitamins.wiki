@@ -6,8 +6,12 @@
 * Component acquisition complete.
 * Start preparing shipping spreadsheet.
 ## May 30. 
-Packing materials and shipping cartons ordered.
-
+Packing / shipping materials ordered.
+## June 3rd. 
+Shipping materials arrived.
+## June 4th. 
+Start filling out shipping sheet.
+  
 ## Component shopping list 
 | Component Name  | Date Ordered | Date Received | Notes |
 | ------------- | ------------- | ------------- | ------------- | 
@@ -28,3 +32,4 @@ Packing materials and shipping cartons ordered.
 | SD card sockets | 29/5  |   |  |
 | Audio sockets | 29/5  |   |  |
 | Passives (caps, resistors, diodes) |29/5   |   |  |
+| SMD reflow oven |30/5   | 3/6  | Blimey that was quick! |
