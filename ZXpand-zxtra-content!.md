@@ -1,4 +1,4 @@
 # Gallery
 
 ### Boards and stencils arrive!
-![BardsAndStencils](https://photos.app.goo.gl/LwZX27vL1SGjAHgB7)
+![BardsAndStencils](images/IMG_20200608_113321.jpg)
