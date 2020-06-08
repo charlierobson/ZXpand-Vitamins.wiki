@@ -3,6 +3,11 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
   
 ## Current state:
+### June 7th.
+* Reflow oven has had its masking tape replaced with kapton, [more mods to do later](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
+* First test board reflowed! An M5Multi-dev cart. Mostly fine but the CPLD needed rework.
+### June 6th.
+* Built a vacuum pick-up system from parts I already had plus a pump from eBay.
 ### June 5th.
 * I've been notified by JLC that they are pleased to inform me that ... _the items listed below have been shippend_ ..!
 * Import taxes paid for parts and boards.
