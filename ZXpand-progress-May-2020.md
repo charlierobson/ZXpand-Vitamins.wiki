@@ -16,7 +16,7 @@ This page will be kept up to date with progress on the construction of the lates
 * Import taxes paid for parts and boards.
 ### June 4th. 
 * Order rate has slowed so I can start filling out shipping spreadsheet.
-* A huge parcel of parts has arrived! [Shopping list](ZXpand-progress-May-2020---shopping-list) updated!
+* A [huge parcel of parts](ZXpand-zxtra-content!#i-build-a-vacuum-pick-up-tool) has arrived! [Shopping list](ZXpand-progress-May-2020---shopping-list) updated!
 ### June 3rd. 
 * Shipping materials arrived.
 ### May 30. 
