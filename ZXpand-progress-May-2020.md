@@ -6,8 +6,8 @@ This page will be kept up to date with progress on the construction of the lates
 ### June 8th.
 * [Oh hello!](ZXpand-zxtra-content!#boards-and-stencils-arrive)
 * Start setting up for stencilling/reflow tests.
-* BONUS! The new PCBs have this **gorgeous** satin finish rather than the old shiny one!
-### June 7th.
+* BONUS! The new PCBs have a **gorgeous** satin finish rather than the old shiny one!
+### June 7th. 
 * Reflow oven has had its masking tape replaced with kapton, [more mods to do later](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
 * First test board reflowed! An M5Multi-dev cart. Mostly fine but the CPLD needed rework.
 ### June 6th.
