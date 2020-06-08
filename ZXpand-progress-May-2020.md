@@ -4,7 +4,8 @@ This page will be kept up to date with progress on the construction of the lates
   
 ## Current state:
 ### June 8th.
-[Oh hello!](ZXpand-zxtra-content!#boards-and-stencils-arrive)
+* [Oh hello!](ZXpand-zxtra-content!#boards-and-stencils-arrive)
+* Start setting up for stencilling/reflow tests.
 ### June 7th.
 * Reflow oven has had its masking tape replaced with kapton, [more mods to do later](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
 * First test board reflowed! An M5Multi-dev cart. Mostly fine but the CPLD needed rework.
