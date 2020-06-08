@@ -22,7 +22,7 @@ This page will be kept up to date with progress on the construction of the lates
 ### June 3rd. 
 * Shipping materials arrived.
 ### May 30. 
-* Packing / shipping materials ordered.
+* Shipping materials ordered.
 ### May 29. 
 * Component acquisition begins. See [shopping list](ZXpand-progress-May-2020---shopping-list).
 * Component acquisition complete. Wow. That was some shopping trip.
