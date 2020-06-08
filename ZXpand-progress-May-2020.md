@@ -5,6 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### June 5th.
 * I've been notified by JLC that they are pleased to inform me that ... _the items listed below have been shippend_ ..!
+* Import taxes paid for parts and boards.
 ### June 4th. 
 * Order rate has slowed so I can start filling out shipping spreadsheet.
 * A huge parcel of parts has arrived! [Shopping list](ZXpand-progress-May-2020---shopping-list) updated!
