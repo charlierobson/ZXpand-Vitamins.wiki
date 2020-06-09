@@ -16,6 +16,7 @@ This page will be kept up to date with progress on the construction of the lates
 ### June 7th. 
 * Reflow oven has had its masking tape replaced with kapton, [more mods to do later](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
 * First test board reflowed! An M5Multi-dev cart. Mostly fine but the CPLD needed rework.
+  * edit - this was because I placed it badly and the solder didn't flow like I thought it would.
 ### June 6th.
 * [Built a vacuum pick-up system](ZXpand-zxtra-content!#i-build-a-vacuum-pick-up-tool) from parts I already had plus a pump from eBay.
 ### June 5th.
