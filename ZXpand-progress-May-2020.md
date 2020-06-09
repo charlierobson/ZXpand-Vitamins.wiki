@@ -3,6 +3,11 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
   
 ## Current state:
+### June 9th.
+* Start thinking about construction
+  * Paste-up
+  * Component handling.
+  * Reflow. Single or double side?
 ### June 8th.
 * [Oh hello!](ZXpand-zxtra-content!#boards-and-stencils-arrive)
 * Start setting up for stencilling/reflow tests.
