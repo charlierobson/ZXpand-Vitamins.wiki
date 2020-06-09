@@ -1,7 +1,7 @@
 # Shopping list 
 | Component/item Name  | Date Ordered | Date Received | Notes |
 | ------------- | ------------- | ------------- | ------------- | 
-| PCB | 29/5  |   |  |
+| PCB | 29/5  | 8/6  |  |
 | Edge connectors | 29/5  |   |  |
 | Regulator 3v3 | 29/5  | 4/6  |  |
 | Regulator 5v | 29/5  | 4/6  |  |
