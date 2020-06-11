@@ -12,7 +12,7 @@
 | RAM chips | 29/5  |   |  |
 | 2x5 header & plug | 29/5  | 4/6  |  |
 | Ribbon cable | 29/5  | 6/6  |  |
-| IDC 9 pin d-sub | 29/5  |   |  |
+| IDC 9 pin d-sub | 29/5  | 10/6  |  |
 | LEDs | 29/5  | 4/6  |  |
 | DIL sockets | 29/5  | 4/6  |  |
 | SD card sockets | 29/5  | 4/6  |  |
