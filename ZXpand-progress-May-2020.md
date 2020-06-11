@@ -5,7 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### June 10th.
 * Re-ordered stencils because the original ones are just too big.
-* Assembly station is coming along nicely!
+* [Assembly station](ZXpand-zxtra-content!#i-build-an-assembly-station) is coming along nicely!
 ### June 9th.
 * Start thinking about construction
   * Paste-up
