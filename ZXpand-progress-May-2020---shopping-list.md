@@ -9,7 +9,7 @@
 | PIC chips | 29/5  |   |  |
 | EEPROM chips | 29/5  |   |  |
 | YM chips | 29/5 |   |  |
-| RAM chips | 29/5  |   |  |
+| RAM chips | 29/5  | 4/6  |  |
 | 2x5 header & plug | 29/5  | 4/6  |  |
 | Ribbon cable | 29/5  | 6/6  |  |
 | IDC 9 pin d-sub | 29/5  | 10/6  |  |
