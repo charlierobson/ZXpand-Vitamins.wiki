@@ -6,6 +6,8 @@ This page will be kept up to date with progress on the construction of the lates
 ### June 10th.
 * Re-ordered stencils because the original ones are just too big.
 * [Assembly station](ZXpand-zxtra-content!#i-build-an-assembly-station) is coming along nicely!
+* Joystick connectors arrived.
+* Joystick cables are cut.
 ### June 9th.
 * Start thinking about construction
   * Paste-up
