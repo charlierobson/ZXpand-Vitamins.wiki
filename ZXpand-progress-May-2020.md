@@ -3,6 +3,9 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
   
 ## Current state:
+### June 10th.
+* Re-ordered stencils because the original ones are just too big.
+* Assembly station is coming along nicely!
 ### June 9th.
 * Start thinking about construction
   * Paste-up
