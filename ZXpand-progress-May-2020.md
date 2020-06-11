@@ -5,6 +5,8 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### June 11th.
 * Edge connectors arrived.
+* I will start experimenting with the reflow oven, try building a few boards up. I know I need better solder, it's on order.
+* I'm starting to build up joystick cables.
 ### June 10th.
 * Re-ordered stencils because the original ones are just too big.
 * [Assembly station](ZXpand-zxtra-content!#i-build-an-assembly-station) is coming along nicely!
