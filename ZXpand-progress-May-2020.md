@@ -1,6 +1,30 @@
 ## State of progress
   
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
+
+Building ZXpands involves a number of processes. Roughly thus:
+
+* Order parts
+* Build boards
+* Make j/s cables
+* Program PICs
+* Program EPROMs
+* Final assembly
+* Testing
+* Packing
+* Shipping
+
+While most are order dependent some happen in parallel, for example the making of the j/s cables. You can build the board in separate operations, up to a point. For example the typical build sequence is:
+
+* solder SMD
+* solder active components
+* install sockets
+* install caps
+* install connectors
+* clean-up
+
+So once all the parts for a particular process are collected then the soldering can begin.
+  
   
 ## Current state:
 ### June 11th.
