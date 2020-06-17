@@ -5,11 +5,19 @@ This page will be kept up to date with progress on the construction of the lates
 Building ZXpands involves a number of processes. Roughly thus:
 
 * Order parts
-* Build boards
-* Make j/s cables
+* Populate boards with SMD
+* Prepare connectors
+  * The edge connectors need trimming. It's a dirty job but someone has to do it.
+* Populate boards with through-hole components
+  * Sockets x 3
+  * IDC header
+  * Reset button
+  * Caps
 * Program PICs
 * Program EPROMs
 * Final assembly
+  * Insert ICs
+* Make j/s cables
 * Testing
 * Packing
 * Shipping
@@ -24,9 +32,24 @@ While most are order dependent some happen in parallel, for example the making o
 * clean-up
 
 So once all the parts for a particular process are collected then the soldering can begin.
-  
-  
+
+Most of these processes have sub-processes. For instance:
+
+* Making joystick cables
+  * Cut ribbon to length
+  * Crimp on DB9
+  * Crimp on ICD-10
+  * Test 
+
 ## Current state:
+### June 16th.
+* I've started testing new solder pastes.
+  * A number of partial boards have emerged from the pasting/baking process.
+  * Not convinced the reflow process is going to give me speed improvement :(
+### June 15th.
+* Upgrade firmware in oven.
+  * Stock firmware is abyssmal.
+  * New firmware gives massive improvement in usability.
 ### June 11th.
 * Edge connectors arrived.
 * I will start experimenting with the reflow oven, try building a few boards up. I know I need better solder, it's on order.
