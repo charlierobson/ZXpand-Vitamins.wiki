@@ -11,6 +11,7 @@ Building ZXpands involves a number of processes. Roughly thus:
 * Populate boards with through-hole components
   * Sockets x 3
   * IDC header
+  * Edge connector
   * Reset button
   * Caps
 * Program PICs
