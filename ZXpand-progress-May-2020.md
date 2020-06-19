@@ -43,6 +43,8 @@ Most of these processes have sub-processes. For instance:
   * Test 
 
 ## Current state:
+### June 18th.
+* Counted edge connectors and found out I was 30 short :( Contacted seller.
 ### June 16th.
 * I've started testing new solder pastes.
   * A number of partial boards have emerged from the pasting/baking process.
