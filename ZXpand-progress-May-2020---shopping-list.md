@@ -2,7 +2,7 @@
 | Component/item Name  | Date Ordered | Date Received | Notes |
 | ------------- | ------------- | ------------- | ------------- | 
 | PCB | 29/5  | 8/6  | JLC knock it out of the park! |
-| Edge connectors | 29/5  | 11/6  |  |
+| Edge connectors | 29/5  | 11/6  | Partial order arrived, 30 short |
 | Regulator 3v3 | 29/5  | 4/6  |  |
 | Regulator 5v | 29/5  | 4/6  |  |
 | CPLDs | 29/5  | 4/6  |  |
