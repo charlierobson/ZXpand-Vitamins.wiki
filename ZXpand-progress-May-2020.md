@@ -43,6 +43,10 @@ Most of these processes have sub-processes. For instance:
   * Test 
 
 ## Current state:
+### June 21st.
+* Baked one side of 35 ZXpand.
+* Hand soldered 1 to see if it was quicker. My mind said it would be, but my stopwatch showed it was 3 x slower!
+* Side 2 is proving hard to bake but it's fairly quick to hand solder so that's what I'll do.
 ### June 18th.
 * Counted edge connectors and found out I was 30 short :( Contacted seller.
 ### June 16th.
