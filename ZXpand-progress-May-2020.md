@@ -43,6 +43,10 @@ Most of these processes have sub-processes. For instance:
   * Test 
 
 ## Current state:
+### June 24th.
+* Progressing with SMD placement. Cooking the passive side, hand-soldering the active side.
+* Cooking is limited to times when I'm in the house by myself because smell.
+* I'm aiming to cook all the passive sides by the weekend.
 ### June 21st.
 * Baked one side of 35 ZXpand.
 * Hand soldered 1 to see if it was quicker. My mind said it would be, but my stopwatch showed it was 3 x slower!
