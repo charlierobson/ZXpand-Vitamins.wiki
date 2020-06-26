@@ -43,6 +43,10 @@ Most of these processes have sub-processes. For instance:
   * Test 
 
 ## Current state:
+### June 26th.
+* Nearly all baking is complete
+* Soldering of active components is progressing well
+* Notification of imminent arrival of EPROMs has been received!
 ### June 24th.
 * Progressing with SMD placement. Cooking the passive side, hand-soldering the active side.
 * Cooking is limited to times when I'm in the house by myself because smell.
