@@ -2,47 +2,14 @@
   
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
-Building ZXpands involves a number of processes. Roughly thus:
-
-* Order parts
-* Populate boards with SMD
-* Prepare connectors
-  * The edge connectors need trimming. It's a dirty job but someone has to do it.
-* Populate boards with through-hole components
-  * Sockets x 3
-  * IDC header
-  * Edge connector
-  * Reset button
-  * Caps
-* Program PICs
-* Program EPROMs
-* Final assembly
-  * Insert ICs
-* Make j/s cables
-* Testing
-* Packing
-* Shipping
-
-While most are order dependent some happen in parallel, for example the making of the j/s cables. You can build the board in separate operations, up to a point. For example the typical build sequence is:
-
-* solder SMD
-* solder active components
-* install sockets
-* install caps
-* install connectors
-* clean-up
-
-So once all the parts for a particular process are collected then the soldering can begin.
-
-Most of these processes have sub-processes. For instance:
-
-* Making joystick cables
-  * Cut ribbon to length
-  * Crimp on DB9
-  * Crimp on ICD-10
-  * Test 
-
 ## Current state:
+### June 28th.
+* Wondering if I might bake parts of side 2 as well.
+  * I originally wasn't going to but I have a new idea.
+### June 27th.
+* RAM soldering complete!
+  * This is the trickiest component, having a 0.5mm pin pitch.
+  * The new soldermask seemed to help, made it a little easier than previous issues.
 ### June 26th.
 * Nearly all baking is complete
 * Soldering of active components is progressing well
@@ -105,3 +72,52 @@ Most of these processes have sub-processes. For instance:
 * Component acquisition complete. Wow. That was some shopping trip.
 ### May 28. 
 * Pre-orders are open.
+
+# Background info
+
+Building ZXpands involves a number of processes. Roughly thus:
+
+* Order parts
+* Populate boards with SMD
+  * One side is 'passives' - the resistors, capacitors etc.
+  * One side is 'actives' - the CPLD, RAM plus sd card socket.
+* Prepare connectors
+* Populate boards with through-hole components
+  * Sockets x 3
+  * IDC header
+  * Edge connector
+  * Reset button
+  * Caps
+* Clean the board - removing last flux traces
+* Program PICs
+* Program EPROMs
+* Final assembly
+  * Insert ICs
+* Make j/s cables
+* Testing
+* Packing
+* Shipping
+
+While most are order dependent some happen in parallel, for example the making of the j/s cables. You can build the board in separate operations, up to a point. For example the typical build sequence is:
+
+* solder SMD
+* solder active components
+* install sockets
+* install caps
+* install connectors
+* clean-up
+
+So once all the parts for a particular process are collected then the soldering can begin.
+
+Most of these processes have sub-processes. For instance:
+
+* Making joystick cables:
+  * Cut ribbon to length
+  * Crimp on DB9
+  * Crimp on ICD-10
+  * Test 
+
+* Preparing edge connectors:
+  * Trimming. It's a dirty job but someone has to do it. The ends need cutting off. 
+  * Pop out two pins on each connector.
+  * Print and fit  'keys' - the little plastic wedge that fills the gap.
