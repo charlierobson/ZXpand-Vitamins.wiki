@@ -3,6 +3,9 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### June 29th.
+* Idea didn't work. Continuing by hand.
+* So far [51 are SMD complete, 35 to go]().
 ### June 28th.
 * Wondering if I might bake parts of side 2 as well.
   * I originally wasn't going to but I have a new idea.
