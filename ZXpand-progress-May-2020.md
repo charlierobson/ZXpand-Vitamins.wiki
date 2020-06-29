@@ -5,7 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### June 29th.
 * Idea didn't work. Continuing by hand.
-* So far [51 are SMD complete, 35 to go]().
+* So far [51 are SMD complete, 35 to go](ZXpand-zxtra-content!#i-build-boards).
 ### June 28th.
 * Wondering if I might bake parts of side 2 as well.
   * I originally wasn't going to but I have a new idea.
