@@ -4,7 +4,7 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 1st.
-* Edge connectors are cut! That's process 1 of 4.
+* Edge connectors are cut! [That's process 1 of 4](#preparing-edge-connectors).
 ### June 30th.
 * Finished SMD. On to the sockets..!
 * Aiming to get the edge connectors cut down in the next few days.
