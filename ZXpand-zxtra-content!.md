@@ -1,6 +1,9 @@
 # Gallery
+### I do cutting!
+![Edge Connectors](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/images/IMG_20200701_215339.jpg)
+
 ### I build boards!
-![Boards](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/images/IMG_20200629_083645.jpg)
+![Boards](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/images/IMG_20200701_215315.jpg)
 
 ### I build an assembly station!
 ![AssemblyStation](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/images/IMG_20200611_081702.jpg)
