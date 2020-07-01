@@ -3,6 +3,8 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### July 1st.
+* Edge connectors are cut! That's process 1 of 4.
 ### June 30th.
 * Finished SMD. On to the sockets..!
 * Aiming to get the edge connectors cut down in the next few days.
@@ -118,13 +120,14 @@ So once all the parts for a particular process are collected then the soldering 
 
 Most of these processes have sub-processes. For instance:
 
-* Making joystick cables:
+#### Making joystick cables:
   * Cut ribbon to length
   * Crimp on DB9
   * Crimp on ICD-10
   * Test 
 
-* Preparing edge connectors:
+#### Preparing edge connectors:
   * Trimming. It's a dirty job but someone has to do it. The ends need cutting off. 
-  * Pop out two pins on each connector.
-  * Print and fit  'keys' - the little plastic wedge that fills the gap.
+  * The saw leaves a burr so those need removing. The slots need to be cleared.
+  * Pop out two pins on each connector for the key.
+  * 3DPrint and fit the 'keys' - the little plastic wedge that fills the gap.
