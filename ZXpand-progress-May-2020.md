@@ -3,6 +3,10 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### June 30th.
+* Finished SMD. On to the sockets..!
+* Aiming to get the edge connectors cut down in the next few days.
+* EEPROMs have arrived. Looking forward to getting into robo-mode to program them.
 ### June 29th.
 * Idea didn't work. Continuing by hand.
 * So far [51 are SMD complete, 35 to go](ZXpand-zxtra-content!#i-build-boards).
