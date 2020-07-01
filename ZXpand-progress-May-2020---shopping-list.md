@@ -7,7 +7,7 @@
 | Regulator 5v | 29/5  | 4/6  |  |
 | CPLDs | 29/5  | 4/6  |  |
 | PIC chips | 29/5  |   |  |
-| EEPROM chips | 29/5  |   |  |
+| EEPROM chips | 29/5  | 30/6  |  |
 | YM chips | 29/5 |   |  |
 | RAM chips | 29/5  | 4/6  |  |
 | 2x5 header & plug | 29/5  | 4/6  |  |
@@ -18,4 +18,4 @@
 | SD card sockets | 29/5  | 4/6  |  |
 | Audio sockets | 29/5  | 4/6  |  |
 | Passives (caps, resistors, diodes) |29/5   | 4/6  |  |
-| SMD reflow oven |30/5   | 3/6  | Blimey that was quick! |
+| SMD reflow oven |30/5   | 3/6  | Blimey that was quick! From Poland! |
