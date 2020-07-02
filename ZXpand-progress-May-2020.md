@@ -3,6 +3,10 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### July 2nd.
+* Edge connectors have had burrs removed.
+* Edge connectors have had key pins removed.
+* 3D printer maintenance commences!
 ### July 1st.
 * Edge connectors are all here now!
 * On to the cutting. [That's process 1 of 4](#preparing-edge-connectors).
