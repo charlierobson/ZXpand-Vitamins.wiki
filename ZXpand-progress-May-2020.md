@@ -4,6 +4,8 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 3rd.
+* 3D printer has new firmware.
+* 3D printer has been recalibrated & configured.
 * Keys printed.
 ### July 2nd.
 * Edge connectors have had burrs removed.
