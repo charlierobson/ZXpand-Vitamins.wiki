@@ -5,6 +5,9 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### July 4th.
 * EEPROMs programmed.
+* Having real problems with solder. 
+  * The new stuff is awful. It leaves a dull finish and is difficult t clean up.
+  * I can't get my usual favourite any more :( I've ordered some replacements to try out.
 ### July 3rd.
 * 3D printer has new firmware.
 * 3D printer has been recalibrated & configured.
