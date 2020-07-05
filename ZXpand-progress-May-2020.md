@@ -13,8 +13,8 @@ This page will be kept up to date with progress on the construction of the lates
 * 3D printer has been recalibrated & configured.
 * Keys printed.
 ### July 2nd.
-* Edge connectors have had burrs removed.
-* Edge connectors have had key pins removed.
+* Edge connectors have had burrs removed. 2/4
+* Edge connectors have had key pins removed. 3/4
 * 3D printer maintenance commences!
 ### July 1st.
 * Edge connectors are all here now!
