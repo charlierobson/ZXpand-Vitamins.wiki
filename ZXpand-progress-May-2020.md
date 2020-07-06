@@ -3,6 +3,10 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### July 6th.
+* Sticky Solder Situation Sorted! The good stuff should be here Wednesday.
+### July 5th.
+* Edge connectors have had keys inserted & glued. 4/4!
 ### July 4th.
 * EEPROMs programmed.
 * Having real problems with solder. 
