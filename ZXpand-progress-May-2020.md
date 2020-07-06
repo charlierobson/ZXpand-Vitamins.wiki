@@ -4,7 +4,7 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 6th.
-* Sticky Solder Situation Sorted! The good stuff should be here Wednesday.
+* Sad Solder Situation Sorted! The good stuff should be here Wednesday.
 ### July 5th.
 * Edge connectors have had keys inserted & glued. 4/4!
 ### July 4th.
