@@ -5,7 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 ## Current state:
 ### July 7th. Tuesday.
 * Stupendous Solder Showed!
-* Second stage board construction [has begun](ZXpand-zxtra-content!#i-build-boards2).
+* Second stage board construction [has begun](ZXpand-zxtra-content!#i-continue-building-boards).
 ### July 6th.
 * Sad Solder Situation Sorted! The good stuff should be here Wednesday.
 ### July 5th.
