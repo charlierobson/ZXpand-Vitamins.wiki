@@ -12,7 +12,7 @@ This page will be kept up to date with progress on the construction of the lates
   * I'm taking a few days off work next week to really get busy with it.
 * I should be able to start shipping the first boards very soon.
 * I'll ship in smallish batches as I complete them...
-  * ... the post office lady doesn't like me turning up with 20 boxes at a time..!
+  * ... the post office lady doesn't like me turning up with 20 boxes at a time!
 ### July 7th. Tuesday.
 * Stupendous Solder Showed!
 * Second stage board construction [has begun](ZXpand-zxtra-content!#i-continue-building-boards).
