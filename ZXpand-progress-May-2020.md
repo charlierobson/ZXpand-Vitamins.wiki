@@ -3,6 +3,11 @@
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
 ## Current state:
+### July 9th.
+* Some PICs have arrived. Not all, but I'm chasing the rest.
+* Second stage building is well under way.
+  * I'm taking a few days off work next week to really get busy with it.
+* I should be able to start shipping the first boards very soon.
 ### July 8th.
 * YM chips have arrived!
 ### July 7th. Tuesday.
