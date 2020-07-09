@@ -4,7 +4,8 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 9th.
-* Bought an ultrasonic cleaner. Manually scrubbing ZXpand boards with IPA is irritating my lungs :*(
+* Bought an ultrasonic cleaner.
+  * Manually scrubbing ZXpand boards with IPA is starting to irritate my lungs :*(
 ### July 8th.
 * YM chips have arrived!
 * Some PICs have arrived. Not all, but I'm chasing the rest.
