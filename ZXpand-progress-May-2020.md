@@ -4,14 +4,15 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 9th.
+* Bought an ultrasonic cleaner. Manually scrubbing ZXpand boards with IPA is irritating my lungs :*(
+### July 8th.
+* YM chips have arrived!
 * Some PICs have arrived. Not all, but I'm chasing the rest.
 * Second stage building is well under way.
   * I'm taking a few days off work next week to really get busy with it.
 * I should be able to start shipping the first boards very soon.
 * I'll ship in smallish batches as I complete them...
   * ... the post office lady doesn't like me turning up with 20 boxes at a time..!
-### July 8th.
-* YM chips have arrived!
 ### July 7th. Tuesday.
 * Stupendous Solder Showed!
 * Second stage board construction [has begun](ZXpand-zxtra-content!#i-continue-building-boards).
