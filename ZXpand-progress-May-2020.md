@@ -2,7 +2,19 @@
   
 This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
 
+* Boards are starting to ship!
+* I'll be shipping in small batches, 10 or so, as they complete.
+* When _your_ parcel is shipped I'll update the order status in SMR.
+
 ## Current state:
+### July 13th.
+* Day off work! Building is on the menu.
+* First 10 packages shipped.
+### July 12th.
+* The first 10 boards are packed and ready to go! Face mask on! Hands gel'd! To the PO!
+### July 11th.
+* Ultrasonic cleaner arrived! 
+* A number of boards cleaned and tested.
 ### July 9th.
 * Bought an ultrasonic cleaner.
   * Manually scrubbing ZXpand boards with IPA is starting to irritate my lungs :*(
