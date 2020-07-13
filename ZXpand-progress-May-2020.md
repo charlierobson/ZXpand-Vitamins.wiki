@@ -5,6 +5,7 @@ This page will be kept up to date with progress on the construction of the lates
 * Boards are starting to ship!
 * I'll be shipping in small batches, 10 or so, as they complete.
 * When _your_ parcel is shipped I'll update the order status in SMR.
+  * If you opted for tracking I will send the tracking number as an SMR message. 
 
 ## Current state:
 ### July 13th.
