@@ -9,7 +9,8 @@ This page will be kept up to date with progress on the construction of the lates
 
 ## Current state:
 ### July 14th.
-* Hoping to get another lot of boards off today.
+* ~~Hoping to get another lot of boards off today.~~
+* 32 parcels shipped! 32 statuses updated :D 
 * Aim to spend the day building.
 ### July 13th.
 * Day off work! Building is on the menu.
