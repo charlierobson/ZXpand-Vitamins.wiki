@@ -8,9 +8,13 @@ This page will be kept up to date with progress on the construction of the lates
   * If you opted for tracking I will send the tracking number as an SMR message. 
 
 ## Current state:
+### July 14th.
+* Hoping to get another lot of boards off today.
+* Aim to spend the day building.
 ### July 13th.
 * Day off work! Building is on the menu.
 * First 10 packages shipped.
+* Good day building, cleaning, assembling boards.
 ### July 12th.
 * The first 10 boards are packed and ready to go! Face mask on! Hands gel'd! To the PO!
 ### July 11th.
