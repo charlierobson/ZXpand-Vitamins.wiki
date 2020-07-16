@@ -1,10 +1,6 @@
 ## State of progress
   
-This page will be kept up to date with progress on the construction of the latest batch of boards. I expect longer turn-around times because of the global mess caused by covid-19. With this in mind I think it will be useful for people to see where we are with the building of the boards.
-
-**Here is the update I've been waiting to give you:**
-
-* Boards are ~~starting to ship~~ ALL SHIPPED!
+* Boards are ALL SHIPPED!
 
 Thank you for your patience and I hope you enjoy your new ZXpand!
 
