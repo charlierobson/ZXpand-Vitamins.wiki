@@ -3,27 +3,7 @@
 Because BASIC doesn't support IN and OUT instructions you will need a bit of POKEing but nothing an adult human can't handle.
 
 ### Disco
-The LEDs on the Zxpands are controllable from software. With a simple OUT instruction you can turn them on and off again.
-
-```
-    ld   a,$b7                    ; green led off
-    ld   bc,$e007
-    out (c),a
-
-    ld   a,$b9                    ; red led off
-    ld   bc,$e007
-    out (c),a
-
-    ld   a,$b6                    ; green led on
-    ld   bc,$e007
-    out (c),a
-
-    ld   a,$b8                    ; red led on
-    ld   bc,$e007
-    out (c),a
-```
-
-Here's some BASIC to try:
+The LEDs on the Zxpands are controllable from software. With a simple OUT instruction you can turn them on and off again. Here's some BASIC to try:
 
 ```
   10 REM ........
@@ -44,3 +24,17 @@ Here's some BASIC to try:
  170 RAND USR 16514
  180 GOTO 100
 ```
+
+Or for those more machine code inclined:
+
+```
+    ld   a,xyz
+    ld   bc,$e007
+    out (c),a
+```
+| xyz Value | Function |
+| --- | --- |
+|$b6|green led on|
+|$b7|green led off|
+|$b8|red led on|
+|$b9|red led off|
