@@ -2,7 +2,7 @@
 
 Yes and No. ZXpand can be used in a number of different memory configurations and there are also some zeddy hardware restrictions at play.
 
-ZXpand can be configured to give two different memory maps. 'Low' which is RAM from 8192 -> 40959 inclusive, and 'High' which is RAM from 16384 to 49151 inclusive. Detecting this and setting RAMTOP at boot would require more ROM space than is available.
+ZXpand [can be configured](ZXpand---Online-Manual#config) to give two different memory maps. 'Low' which is RAM from 8192 -> 40959 inclusive, and 'High' which is RAM from 16384 to 49151 inclusive. Detecting this at boot and setting up BASIC accordingly would require more ROM space than is available.
 
 The funky hardware of the zeddy introduces a potential problem with the display file on machines with > 16K. If the d-file straddles the 32k memory address boundary the machine will crash. There's nothing anyone can do about that. There are some tricksy ways around it though.
 
