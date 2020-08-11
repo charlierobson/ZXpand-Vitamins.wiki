@@ -8,7 +8,7 @@ The funky hardware of the zeddy introduces a potential problem with the display 
 
 ### So how can the full 32k be used by BASIC?
 
-Direct data storage is always available within the configured range. Its bytes are yours for the filling. You can use LOAD, PEEK and POKE with impunity.
+Direct data storage is always available within the configured range. Its bytes are yours for the filling. You can use [LOAD, SAVE](ZXpand---Online-Manual#load), PEEK and POKE with impunity.
 
 For use with very large BASIC programs or variable data you need to inform BASIC that the memory is available. To do this you need to set RAMTOP. If you don't know what this is you shouldn't be messing with it ;) But if you insist you can set RAMTOP like so:
 
