@@ -11,7 +11,7 @@ The LEDs on the Zxpands are controllable from software. With a simple OUT instru
   20 POKE L,62
   30 POKE L+2,1
   40 POKE L+3,7
-  50 POKE L+3,224
+  50 POKE L+4,224
   60 POKE L+5,237
   70 POKE L+6,121
   80 POKE L+7,201
