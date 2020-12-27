@@ -472,13 +472,13 @@ ___
 ## TROUBLESHOOTING
 
 ### ZXpand keeps resetting or I get weird interference on screen with ZXpand attached
-This is most likely a power issue. The supply being used is not able to deliver enough current or the internal regulator has degraded over the years. The original sinclair power supplies produce 9-12v at ~700mA. I recommend a new power supply that is able to produce 7.5V at 750mA+. This will ensure there is enough current and keep the zeddy cooler while working. Something like this:
+This is most likely a power issue. The supply being used is not able to deliver enough current or the internal regulator has degraded over the years. The original sinclair power supplies produce 9-12v at ~700mA. I recommend a new power supply that is able to produce 7.5V at 1A+. This will ensure there is enough current and keep the zeddy cooler while working. Something like this:
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-mainunit.jpg">
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-adapters.jpg">  
 
 The details here are:
 * 7.5V is selectable or the unit's fixed output.
-* 1000mA+ though less might be OK.
+* 1000mA+ though less might be OK. 750mA is common and should work.
 * 3.5mm TRS (tape/jack plug) connector - They used to be common but now are not.
 * Straight adapters - Most are right-angled now. They might work but I can't say.
 
