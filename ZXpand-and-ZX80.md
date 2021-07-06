@@ -19,7 +19,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 * Other options may be available as you're reading this
   * Please contact SirMorris via email or message at SellMyRetro
 
-### Setting up
+### Setting up ZXpand+
 
 #### One-time setup
 
