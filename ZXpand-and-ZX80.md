@@ -34,8 +34,8 @@ All being well the system will behave as normally expected.
 * Put the ZX80/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
 * Attach ZXpand+ to ZX80 using a suitable method and power the system
 * ZX80 is held in reset during programming so no screen activity is expected.
-* Yellow LED should come on and remain on
-* Wait 2-4 minutes - some occasional green LED blinks will be seen
+* Right-hand LED should come on and remain on
+* Wait 2-4 minutes - some occasional, brief, blinks will be seen on left LED
 
 All being well the system should behave as normal after flashing. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
 
