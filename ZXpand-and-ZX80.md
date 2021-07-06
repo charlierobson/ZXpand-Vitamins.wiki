@@ -25,7 +25,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 
 * [Download the ZX81 and ZX80 CPLD programming files](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/cpld-images) and stash them somewhere safe
 * Swap ZX80 ROM for ZXpand-enhanced version
-* Test
+* Test ZX80
 
 All being well the system will behave as normally expected. 
 
