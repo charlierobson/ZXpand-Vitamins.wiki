@@ -6,7 +6,7 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
 
 * The ZX80 lacks a ROM select line on its edge connector and this means that the internal ROM cannot be over-ridden by external hardware and needs to be swapped for a suitable replacement which has the ZXpand drivers added. No modern direct replacement chip exists but there are solutions in the form of adaptors to make or buy. Fortunately pretty much every ZX80 I've ever met seems to have the ROM socketed.
 
-* Due to the way ZX80 is constructed the memory map is full of shadows and these are not easily removed. This not only limits the expansion possibilities of memory but unfortunately also clashes with the decoding logic of ZXpand series interfaces. In the classic model a jumper exists to put the decoding logic into a ZX80 compatible mode, but no such jumper exists on ZXpand+ due to device pin count limits. It does have in-place programmable support logic though, so ZX80 support is possible though not necessarily switchable at this time.
+* Due to the way ZX80 is constructed the memory map is full of shadows and these are not easily removed. This not only limits the expansion possibilities of memory but unfortunately also clashes with the decoding logic of ZXpands. In the classic model a jumper exists to put the decoding logic into a ZX80 compatible mode, but no such jumper exists on ZXpand+ due to device pin count limits. ZXpand+ can change its decoding logic with a simple flashing procedure, but this will need to be done every time you swap between ZX80 and ZX81.  
 
 ### Buying hardware
 
@@ -16,6 +16,8 @@ ZXpand+ retains a level of compatibility with ZX80 computers but some modest lev
   * [Search SellMyRetro](https://www.sellmyretro.com/search/naturalSearch?keyword=extender)
 * An (E)EPROM adapter
   * [Google search for suitable adapter](https://goo.gl/YpuKBh)
+* Other options may be available as you're reading this
+  * Please contact SirMorris via email or message at SellMyRetro
 
 ### Setting up
 
