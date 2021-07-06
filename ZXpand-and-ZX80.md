@@ -39,24 +39,24 @@ All being well the system will behave as normally expected.
 
 All being well the system should behave as normal after flashing. Except now pressing Z will yield the CAT keyword, and pressing enter afterwards should yield a directory listing. LOAD "SOMEFILE" will load 'somefile.o' from the SD card.
 
-When satisfied, remove the .xsv file from the SD card otherwise you will be waiting again after the next boot. This is harmless but irritating.
+When satisfied, remove the sd card containing the .xsv file. Or delete it. Otherwise you will be waiting again after the next boot. This is harmless but irritating.
 
 ### Restoring ZX81 mode
 
 * Put the ZX81/zxpplus.xsv file in the root of your SD card and insert it in ZXpand+
 * Attach ZXpand to ZX81 and power on
 * ZX81 is held in reset during programming so no screen activity is expected.
-* Yellow LED should come on and remain on
-* Wait 2-4 minutes - some occasional green LED blinks will be seen
+* Right-most LED should come on and remain on
+* Wait 2-4 minutes - some occasional, briedf, blinks will be seen on left LED
 
 All being well the ZXpand+ sign-on banner will be seen on-screen as expected when the process completes.
 
-Remove the .xsv file from the card.
+Remove the .xsv file from the card or delete it as before.
 
 ### Oh no! I accidentally interrupted the flashing process! Is it broken now?
 
-No. Worry not :D Just start again. The interface most likely won't work temporarily, but the boot-loader is very resilient and should correct most problems at next power-on.
+No. Worry not :D Just start again. The interface won't work temporarily, but the boot-loader is very resilient and should correct most problems at next power-on.
 
 ### The future?
 
-It may be possible to add a switch to the ZXpand+ in order to swap between 80/81 operating modes. This could be of use to people regularly switching between the two systems. It would probably preclude the use of the 'TurboSound' enhancer board, but this may not be of much concern to some.
+It may be possible to add a switch to the ZXpand+ in order to swap between 80/81 operating modes. This could be of use to people regularly switching between the two systems. It would probably preclude the use of the 'TurboSound' enhancer board, but this may not be of much concern to most.
