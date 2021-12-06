@@ -14,11 +14,13 @@ The ZXpand+ is an all-in-one expansion solution for Sinclair ZX81 computers and 
 ___
 ## COMPATIBILITY
 
-The ZXpand will work with all standard Sinclair ZX81 and TS/1000 Computers. 
+The ZXpand will work with all standard Sinclair ZX81 and TS1000/1500 Computers. 
 
 The plus is backwards compatible at a software level with the classic ZXpand.
 
-Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes need additional hardware due to the way the ZX81 video generation works.
+* Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes need additional hardware due to the way the ZX81 video generation works.
+
+* The TS1500 has a different port arrangement and the ZXpand will obscure the video and tape jacks. There are a number of work-arounds for this such as using a port extensder or adding a video 'flying lead' when you do the composite video mod.
 
 __This manual aims to be correct but may contain out of date information as the firmware is under constant development. If in doubt make sure that the firmware on your device is up-to-date, listed features may only be available in the latest firmware release.__
 
