@@ -20,7 +20,7 @@ The plus is backwards compatible at a software level with the classic ZXpand.
 
 * Some hi-resolution programs require additional modifications to the ZX81 in order to work. These will usually be identified as requiring ‘CHR$128’ or ‘UDG’ add-ons. These schemes need additional hardware due to the way the ZX81 video generation works.
 
-* The TS1500 has a different port arrangement and the ZXpand will obscure the video and tape jacks. There are a number of work-arounds for this such as using a port extensder or adding a video 'flying lead' when you do the composite video mod.
+* The TS1500 has a different port arrangement and the ZXpand will obscure the video and tape jacks. There are a number of work-arounds for this such as using a port extender or adding a video 'flying lead' when you do the composite video mod.
 
 __This manual aims to be correct but may contain out of date information as the firmware is under constant development. If in doubt make sure that the firmware on your device is up-to-date, listed features may only be available in the latest firmware release.__
 
@@ -473,8 +473,11 @@ The interface can report the following errors. They are shown in inverse video t
 ___
 ## TROUBLESHOOTING
 
+### I get error 3 when I try to CAT or LOAD
+This is usually a problem with the SD card. While ZXpand is compatible with most cards there will be some that will refuse to work even though they are fine in your computer. If possible try a different card. Newer and faster/bigger are not always better. Check the format of the card. If it's convenient you can try reformatting it. See the guide in the 'getting started' section.
+
 ### ZXpand keeps resetting or I get weird interference on screen with ZXpand attached
-This is most likely a power issue. The supply being used is not able to deliver enough current or the internal regulator has degraded over the years. The original sinclair power supplies produce 9-12v at ~700mA. I recommend a new power supply that is able to produce 7.5V at 1A+. This will ensure there is enough current and keep the zeddy cooler while working. Something like this:
+This is most likely a power issue. The supply being used is not able to deliver enough current or the internal regulator has degraded over the years. The original sinclair power supplies produce 9-12v at ~700mA. I recommend a new power supply that is able to produce 7.5V at 1A+. This will ensure there is enough current, keep the zeddy cooler while working and reduce the wear on its internal regulator. Something like this:
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-mainunit.jpg">
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/supply-adapters.jpg">  
 
@@ -484,11 +487,11 @@ The details here are:
 * 3.5mm TRS (tape/jack plug) connector - They used to be common but now are not.
 * Straight adapters - Most are right-angled now. They might work but I can't say.
 
-### I see error 9 when I boot  
+### I see error 9 every time I boot
 ZXpand is set to auto-boot but there is no 'menu.p' file in the root directory of the sd card. See section on the CONFIG command.
 
 ### The red light stays on and the zeddy's screen is black  
-The firmware is corrupted and you need to re-flash it. Follow the update instructions.
+The firmware is probably corrupted and you need to re-flash it. Follow the update instructions.
 
 ### The zeddy screen is black and no lights flash at boot  
 You should re-flash the CPLD bitfile, Follow the update instructions.
