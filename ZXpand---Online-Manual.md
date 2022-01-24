@@ -438,9 +438,13 @@ Unfortunately ZX81 BASIC lacks bitwise operators, so decoding this value may be 
 ___
 ## JOYSTICK/SERIAL EXPANSION CONNECTOR PINOUT
 
-As well as joystick connections the expansion connection also exposes 5 & 3.3 voltses, and 5V TTL serial lines. The joystick lines are general purpose TTL IO and can potentially be used for directly interfacing with other 5V digital signals.
+The joystick interface is different depending on whether you have an issue 5.1 or 5.2 ZXpand+. Both interfaces offer a 5V TTL serial port as well as the joystick functionality. Prior to issue 5.2 the rectangular connector offers both 5 & 3.3 voltses for use by the intrepid experimentor. From issue 5.2 onward the 3.3v line is not present. It's easier to produce 3.3v from a 5v source than it is the other way around.
+
+The joystick lines are general purpose TTL IO and can potentially be used for directly interfacing with other 5V digital signals.
 
 #### ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!
+
+Connectors prior to 5.2:
 
 |Pin|Function|Pin|Function|
 |:-:|---|:-:|---
@@ -450,7 +454,7 @@ As well as joystick connections the expansion connection also exposes 5 & 3.3 vo
 |7| Right |8| RX |
 |9| TX |10| 3V3 |
 
-Here is a graphic representation of the connector pinout and the numbering of a cable terminated with a 10 way IDC connector:
+Here is a graphic representation of the connector pinout for boards prior to issue 5.2, and the numbering of a cable terminated with a 10 way IDC connector:
 ![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
 
 ___
