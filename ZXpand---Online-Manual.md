@@ -84,6 +84,8 @@ Parameters to the command and their effects are:
 | "J=udlrf" | Controls which keys are to be emulated by the joystick when using INKEY$. See notes below. |
 
 #### Notes:  
+Issue 5.2 of ZXpand maps an 8K block of RAM into two areas of the memory map simultaneously. A shadow of the block at 8-16K also appears at 40-48K. There is no need to use the CONFIG "M=.." command to move the block around. This should make things simpler for personal use. If you're developing a program that you intend to distribute however, you'll need to still use the CONFIG command for compatibility with previous issues of ZXpand. If you have some exotic hardware that requires a particular memory map incompatible with this arrangement then it is possible to restore the previous functionality by flashing a new configuration to the memory mapping chip. See '[[firmware updates]]'
+
 The RAM address mapping set by CONFIG-M is preserved in the interface's EEPROM until it is next changed or a factory reset is performed. Some hi-res programs expect RAM in the 8-16K area. These are usually identified as using the ‘WRX’ scheme. Most 32K programs expect a continuous memory block from 16-48K.
 
 Configuration bits are used to specify certain operating modes of the ZX81. The bits are combined into the configuration byte. 
@@ -333,7 +335,7 @@ Interface firmware updates are performed via the SD card boot loader. The firmwa
 
 The firmware revision is displayed at power-on.
 
-The ZXpand+ contains some programmable logic in the form of a CPLD and this can also be updated in-place. Should the need arise then a file should placed on the SD card and the device rebooted. Because the main firmware is in charge of this process, rather than the space-limited bootloader, then the restrictions outlined above are not relevant.
+The ZXpand+ contains some programmable logic in the form of a CPLD and this can also be updated in-place. Should the need arise then a file called zxpplus.xvf should placed on the SD card and the device rebooted. Because the main firmware is in charge of this process, rather than the space-limited bootloader, then the restrictions outlined above are not relevant.
 
 To determine which revision of overlay ROM you have, type 
 ```
