@@ -335,7 +335,7 @@ Interface firmware updates are performed via the SD card boot loader. The firmwa
 
 The firmware revision is displayed at power-on.
 
-The ZXpand+ contains some programmable logic in the form of a CPLD and this can also be updated in-place. Should the need arise then a file called zxpplus.xvf should placed on the SD card and the device rebooted. Because the main firmware is in charge of this process, rather than the space-limited bootloader, then the restrictions outlined above are not relevant.
+The ZXpand+ contains some programmable logic in the form of a CPLD and this can also be updated in-place. Should the need arise then a file called zxpplus.xvf should placed on the SD card and the device rebooted. Because the main firmware is in charge of this process, rather than the space-limited bootloader, then the restrictions outlined above are not relevant. CPLD firmware images are found [here](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/cpld-images/ZX81).
 
 To determine which revision of overlay ROM you have, type 
 ```
