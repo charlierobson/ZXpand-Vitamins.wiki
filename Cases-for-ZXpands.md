@@ -1,6 +1,6 @@
 SirMorris does not make cases/enclosures for the ZXpand+. This doesn't mean they're not available however. Other users have taken on this challenge and there are options if you want to wrap your ZXpand in a warm cosy jacket :D
 
-**In January 2022 the design of the ZXpand changed. Issue 5.2 no longer has the 10 pin rectangular connector which would accept the joystick 'flying lead'.**
+**In January 2022 the design of the ZXpand changed. Issue 5.2 no longer has the 10 pin rectangular connector which would accept the joystick 'flying lead'.**  
 <img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpand-js-conns.jpg">  
 **On the left, ZXpand+ boards before issue 5.2. On the right, issue 5.2 onward.**
 
