@@ -6,4 +6,4 @@ It works by intercepting and analysing the ZX81's video output and cassette sign
 
 You can build a very basic WESPI with just a few parts but if you're feeling a little more adventurous you can expand it with a ~16K RAM pack~ VGA video output. Here is a ZX81 with ZXpand and WESPI connected to a VGA monitor, showing the menu.
 
-<img width="300" height="300" src="https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/wespi-vga.jpg">  
+![wespi-vga](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/wespi-vga.jpg)
