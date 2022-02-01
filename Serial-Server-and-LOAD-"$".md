@@ -60,7 +60,7 @@ This is V2.5 of the classic ZXPand firmware, and the second in the newly minted 
 
 ## SERIAL CONNECTIONS
 
-#### ZXpand uses 5V TTL signalling levels. Be sure that whatever you connect to your device will neither damage your ZXp nor be damaged by it!
+**ZXpand uses 5V TTL signalling levels. Be sure that whatever you connect to your device will neither damage your ZXp nor be damaged by it!**
 
 Transmit and receive labels shown here are ZXpand-relative, i.e. ZXpand TX should connect to RX on the computer hosting the server.
 
