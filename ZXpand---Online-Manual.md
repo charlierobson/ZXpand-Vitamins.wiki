@@ -442,7 +442,7 @@ The joystick interface is different depending on whether you have an issue 5.1 o
 
 The joystick lines are general purpose TTL IO and can potentially be used for directly interfacing with other 5V digital signals.
 
-#### ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!
+**ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!**
 
 The pinout is thus:
 
