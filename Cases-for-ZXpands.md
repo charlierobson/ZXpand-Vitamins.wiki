@@ -6,7 +6,7 @@ SirMorris does not make cases/enclosures for the ZXpand+. This doesn't mean they
 
 Cases for issue 5.2 and above are different to those for the older style boards.
 
-Enclosures for ZXpands before issue 5.2 are [available on Sell My Retro](https://www.sellmyretro.com/offer/details/zxpand%2B-enclosure-25918).
+Enclosures for 5.1 and below are [available on Sell My Retro](https://www.sellmyretro.com/offer/details/zxpand%2B-enclosure-25918).
 
 A very talented friend of the ZXpand has designed a case for issue 5.1 ZXpand+ that can be 3D printed. He has generously [published the design](https://www.prusaprinters.org/prints/125401-sinclair-zx81-timex-sinclair-ts1000-zxpand-case) so anyone with access to a 3D printer can make their own. A design for issue 5.2 will hopefully be published soon.
 
