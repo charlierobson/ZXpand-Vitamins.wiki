@@ -1,4 +1,4 @@
-Welcome to the ZXpand-Vitamins wiki!
+Welcome to the ZXpand wiki!
 
 Home of the [ZXpand+ manual](https://github.com/charlierobson/ZXpand-Vitamins/wiki/ZXpand---Online-Manual).
 
