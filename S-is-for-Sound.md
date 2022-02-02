@@ -10,4 +10,4 @@ You can pick up the program from:
 
 #### How can I make sounds in my own program?
 
-Once you have made and exported your sound bank you can load or compile it into a suitable player.
+Once you have made and exported your sound bank you can load or compile it into a suitable player. Here are example players for [machine code](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/sfxplay-mc) programs and [BASIC](https://github.com/charlierobson/ZXpand-Vitamins/tree/master/sfxplay-rem) programs.
