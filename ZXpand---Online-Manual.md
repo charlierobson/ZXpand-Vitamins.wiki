@@ -460,7 +460,7 @@ The pinout for 5.2 and prior is thus:
 
 * only on boards prior to issue 5.2.
 
-The pinout for 5.3 and prior is thus:
+The pinout for 5.3 and later is thus:
 
 |Pin|Function|Pin|Function|
 |:-:|---|:-:|---
