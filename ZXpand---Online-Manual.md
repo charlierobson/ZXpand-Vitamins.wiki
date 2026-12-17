@@ -448,7 +448,7 @@ Here is a graphic representation of the connector pinouts for versions 5.2 with 
 
 ![zxp-io-conn](https://github.com/user-attachments/assets/e60c6458-a35d-44e5-a308-f31bedc2c3e9)
 
-The pinout is thus:
+The pinout for 5.2 and prior is thus:
 
 |Pin|Function|Pin|Function|
 |:-:|---|:-:|---
@@ -459,6 +459,18 @@ The pinout is thus:
 |9| TX |10*| 3V3 |
 
 * only on boards prior to issue 5.2.
+
+The pinout for 5.3 and prior is thus:
+
+|Pin|Function|Pin|Function|
+|:-:|---|:-:|---
+|1| Up |6| Fire |
+|2| Down |7| 5V0 |
+|3| Left |8| GND |
+|4| Right |9| RX |
+|5| TX |||
+
+
 ___
 ## BASIC ERROR CODES
 
