@@ -444,6 +444,10 @@ The joystick lines are general purpose TTL IO and can potentially be used for di
 
 **ZXpand uses 5V TTL signalling levels on its serial port. Be sure that whatever you connect to your device will neither damage your ZXpand nor be damaged by it!**
 
+Here is a graphic representation of the connector pinouts for versions 5.2 with rectangular connector and later with a d-sub.
+
+![zxp-io-conn](https://github.com/user-attachments/assets/e60c6458-a35d-44e5-a308-f31bedc2c3e9)
+
 The pinout is thus:
 
 |Pin|Function|Pin|Function|
@@ -455,11 +459,6 @@ The pinout is thus:
 |9| TX |10*| 3V3 |
 
 * only on boards prior to issue 5.2.
-
-Here is a graphic representation of the connector pinouts for versions 5.2 with rectangular connector and later with a d-sub.
-
-![zxp-io-conn](https://github.com/user-attachments/assets/e60c6458-a35d-44e5-a308-f31bedc2c3e9)
-
 ___
 ## BASIC ERROR CODES
 
