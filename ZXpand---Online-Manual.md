@@ -457,9 +457,8 @@ The pinout is thus:
 * only on boards prior to issue 5.2.
 
 Here is a graphic representation of the connector pinouts for versions 5.2 with rectangular connector and later with a d-sub.
-<img width="2000" height="856" alt="zxpp-io-conn-pinout-with-dsub" src="https://github.com/user-attachments/assets/e60c6458-a35d-44e5-a308-f31bedc2c3e9" />
 
-![zxp-io-conn](https://github.com/charlierobson/ZXpand-Vitamins/blob/master/blob/zxpp-io-conn-pinout.png)
+![zxp-io-conn](https://github.com/user-attachments/assets/e60c6458-a35d-44e5-a308-f31bedc2c3e9)
 
 ___
 ## BASIC ERROR CODES
