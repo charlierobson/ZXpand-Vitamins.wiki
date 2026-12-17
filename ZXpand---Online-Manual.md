@@ -458,7 +458,7 @@ The pinout for 5.2 and prior is thus:
 |7| Right |8| RX |
 |9| TX |10*| 3V3 |
 
-* only on boards prior to issue 5.2.
+*only on boards prior to issue 5.2.
 
 The pinout for 5.3 and later is thus:
 
